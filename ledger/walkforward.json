@@ -1,15 +1,15 @@
 {
  "version": 1,
- "generated_at": "2026-12-05T15:42:01.568115+00:00",
+ "generated_at": "2026-12-19T12:17:03.177990+00:00",
  "spec_hash": "91bbc2a7e466",
  "sample": "forward",
  "sample_label": "FORWARD CROSS-SECTIONAL SAMPLE",
  "universe": "ledger/xsec/ \u2014 the whole scored cross-section",
  "population": "complete (every de-duplicated non-stable asset scored that night)",
  "sample_caveat": "Began accumulating 2026-09-15. Wide and shallow: it measures the population the board actually publishes, and it has not yet measured anything.",
- "nights": 67,
+ "nights": 68,
  "from": "2026-09-15",
- "to": "2026-12-05",
+ "to": "2026-12-19",
  "horizons": [
   1,
   7,
@@ -30,22 +30,22 @@
    "realised": 14353,
    "horizon-incomplete": 234,
    "left-universe": 190,
-   "unpriced": 936,
-   "total": 15713
+   "unpriced": 1170,
+   "total": 15947
   },
   "7": {
    "realised": 12660,
-   "horizon-incomplete": 702,
+   "horizon-incomplete": 234,
    "left-universe": 486,
-   "unpriced": 1865,
-   "total": 15713
+   "unpriced": 2567,
+   "total": 15947
   },
   "30": {
    "realised": 7888,
-   "horizon-incomplete": 3967,
+   "horizon-incomplete": 1170,
    "left-universe": 804,
-   "unpriced": 3054,
-   "total": 15713
+   "unpriced": 6085,
+   "total": 15947
   }
  },
  "ic": {
@@ -1103,5 +1103,5 @@
   }
  },
  "basis": "Walk-forward over the recorded cross-section. Every snapshot is joined to prices recorded at exactly snapshot + horizon days and to nothing else; a horizon that has not elapsed, a symbol that left the universe and a night that was never recorded are three different states and are reported as three. Nothing here is calibrated from: the factor bounds and the dominance thresholds are fixed by AUDIT-PHASE2A and are not re-fitted on this sample.",
- "sufficiency": "This report runs on whatever history exists and says so. With 67 night(s) recorded, 6 of 18 IC cells are measurable; the rest read INSUFFICIENT, which is a statement about the sample and not about the signal."
+ "sufficiency": "This report runs on whatever history exists and says so. With 68 night(s) recorded, 6 of 18 IC cells are measurable; the rest read INSUFFICIENT, which is a statement about the sample and not about the signal."
 }

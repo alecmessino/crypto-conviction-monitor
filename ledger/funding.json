@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T15:42:01.589404+00:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T12:17:03.194729+00:00",
   "spec_hash": "91bbc2a7e466",
   "venues": {
     "binance": {
-      "status": "unreachable",
-      "detail": "premiumIndex failed (HTTP Error 451: )",
-      "markets": 0,
-      "http_status": 451,
-      "policy_blocked": true
+      "status": "live",
+      "detail": "120 market(s); 844 non-default interval(s)",
+      "markets": 120,
+      "http_status": null,
+      "policy_blocked": false
     },
     "bybit": {
-      "status": "unreachable",
-      "detail": "tickers failed (HTTP Error 403: Forbidden)",
-      "markets": 0,
-      "http_status": 403,
-      "policy_blocked": true
+      "status": "live",
+      "detail": "129 market(s); 905 interval(s) resolved",
+      "markets": 129,
+      "http_status": null,
+      "policy_blocked": false
     },
     "gateio": {
       "status": "live",
-      "detail": "132 market(s); intervals 1h x1, 4h x61, 8h x70",
-      "markets": 132,
+      "detail": "137 market(s); intervals 1h x1, 4h x63, 8h x73",
+      "markets": 137,
       "http_status": null,
       "policy_blocked": false
     },
     "kraken": {
       "status": "live",
-      "detail": "81 perpetual(s) at 1h; 9 sub-cent index price(s) excluded",
-      "markets": 81,
+      "detail": "83 perpetual(s) at 1h; 9 sub-cent index price(s) excluded",
+      "markets": 83,
       "http_status": null,
       "policy_blocked": false
     },
     "dydx": {
       "status": "live",
-      "detail": "44 market(s) at 1h; 249 non-active skipped",
-      "markets": 44,
+      "detail": "19 market(s) at 1h; 276 non-active skipped",
+      "markets": 19,
       "http_status": null,
       "policy_blocked": false
     },
     "hyperliquid": {
       "status": "live",
-      "detail": "85 market(s) at 1h",
-      "markets": 85,
+      "detail": "88 market(s) at 1h",
+      "markets": 88,
       "http_status": null,
       "policy_blocked": false
     },
@@ -60,7 +60,7 @@
       "policy_blocked": false
     }
   },
-  "consolidated_markets": 139,
+  "consolidated_markets": 146,
   "thresholds": {
     "overheated_apr": 40.0,
     "elevated_apr": 12.0,
@@ -81,71 +81,58 @@
     "hold_days": 30
   },
   "modifiers_applied": {
-    "ALGO": 1.0965,
-    "VVV": 0.9771,
-    "JST": 0.978,
-    "BTW": 1.0174
+    "BNB": 0.9873,
+    "BTW": 1.15,
+    "ALGO": 1.0449,
+    "CAP": 0.9291
   },
   "assets": [
     {
-      "symbol": "FIGR_HELOC",
-      "price": 1.04,
-      "funding_rate_8h": null,
-      "funding_rate_raw": null,
-      "interval_hours": null,
-      "funding_apr": null,
-      "regime": null,
-      "score_modifier": 1.0,
-      "modifier_reason": "no funding feed",
-      "rsi7": 49.22,
-      "price_chg_24h": 0.29885,
-      "venue": null,
-      "venues_n": null,
-      "apr_spread": null,
-      "interval_basis": null,
-      "gap_filled": false,
-      "oi_usd": null,
-      "severity": 0.0,
-      "apr_trail": null,
-      "score_modifier_trail": 1.0,
-      "trail_n": null,
-      "pos_share": null,
-      "by_venue": {}
-    },
-    {
-      "symbol": "ZEC",
-      "price": 779.29,
-      "funding_rate_8h": 5.58e-05,
-      "funding_rate_raw": 5.58e-05,
+      "symbol": "XMR",
+      "price": 368.49,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 0.0001,
       "interval_hours": 8.0,
-      "funding_apr": 6.1101,
+      "funding_apr": 10.95,
       "regime": "NEUTRAL",
       "score_modifier": 1.0,
-      "modifier_reason": "neutral carry at 6% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 34.25,
-      "price_chg_24h": -13.50314,
-      "venue": "gateio",
-      "venues_n": 5,
-      "apr_spread": 95.9681,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 24.17,
+      "price_chg_24h": 2.85024,
+      "venue": "binance",
+      "venues_n": 6,
+      "apr_spread": 54.4855,
       "interval_basis": "reported",
       "gap_filled": false,
-      "oi_usd": 91088773.43,
+      "oi_usd": 18748987.74,
       "severity": 0.0,
-      "apr_trail": 4.3612,
+      "apr_trail": 6.2506,
       "score_modifier_trail": 1.0,
-      "trail_n": 7,
-      "pos_share": 0.714,
+      "trail_n": 6,
+      "pos_share": 0.833,
       "by_venue": {
-        "gateio": {
-          "funding_apr": 6.1101,
+        "binance": {
+          "funding_apr": 10.95,
           "interval_hours": 8.0,
-          "funding_rate": 5.58e-05,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
           "interval_basis": "reported"
         },
         "kraken": {
-          "funding_apr": -9.2441,
+          "funding_apr": 54.4855,
           "interval_hours": 1.0,
-          "funding_rate": -1.0552671480445516e-05,
+          "funding_rate": 6.219808227704586e-05,
           "interval_basis": "protocol"
         },
         "dydx": {
@@ -155,47 +142,16 @@
           "interval_basis": "protocol"
         },
         "hyperliquid": {
-          "funding_apr": 10.95,
+          "funding_apr": 12.8808,
           "interval_hours": 1.0,
-          "funding_rate": 1.25e-05,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": 86.724,
-          "interval_hours": 1.0,
-          "funding_rate": 9.9e-05,
+          "funding_rate": 1.47041e-05,
           "interval_basis": "protocol"
         }
       }
     },
     {
-      "symbol": "LEO",
-      "price": 8.8,
-      "funding_rate_8h": null,
-      "funding_rate_raw": null,
-      "interval_hours": null,
-      "funding_apr": null,
-      "regime": null,
-      "score_modifier": 1.0,
-      "modifier_reason": "no funding feed",
-      "rsi7": 29.82,
-      "price_chg_24h": -4.14155,
-      "venue": null,
-      "venues_n": null,
-      "apr_spread": null,
-      "interval_basis": null,
-      "gap_filled": false,
-      "oi_usd": null,
-      "severity": 0.0,
-      "apr_trail": null,
-      "score_modifier_trail": 1.0,
-      "trail_n": null,
-      "pos_share": null,
-      "by_venue": {}
-    },
-    {
       "symbol": "HYPE",
-      "price": 56.75,
+      "price": 66.21,
       "funding_rate_8h": 0.0001,
       "funding_rate_raw": 5e-05,
       "interval_hours": 4.0,
@@ -203,36 +159,48 @@
       "regime": "NEUTRAL",
       "score_modifier": 1.0,
       "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 18.88,
-      "price_chg_24h": -8.45372,
-      "venue": "gateio",
-      "venues_n": 5,
-      "apr_spread": 87.8404,
+      "rsi7": 47.75,
+      "price_chg_24h": 4.012,
+      "venue": "binance",
+      "venues_n": 7,
+      "apr_spread": 88.476,
       "interval_basis": "reported",
       "gap_filled": false,
-      "oi_usd": 141652997.46,
+      "oi_usd": 197032066.52,
       "severity": 0.0,
-      "apr_trail": 7.9747,
+      "apr_trail": 8.1624,
       "score_modifier_trail": 1.0,
       "trail_n": 7,
       "pos_share": 1.0,
       "by_venue": {
-        "gateio": {
+        "binance": {
           "funding_apr": 10.95,
           "interval_hours": 4.0,
           "funding_rate": 5e-05,
           "interval_basis": "reported"
         },
+        "bybit": {
+          "funding_apr": 9.6119,
+          "interval_hours": 8.0,
+          "funding_rate": 8.778e-05,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 9.5703,
+          "interval_hours": 4.0,
+          "funding_rate": 4.37e-05,
+          "interval_basis": "reported"
+        },
         "kraken": {
-          "funding_apr": 18.567,
+          "funding_apr": 25.9998,
           "interval_hours": 1.0,
-          "funding_rate": 2.1195197222802186e-05,
+          "funding_rate": 2.9680133336080635e-05,
           "interval_basis": "protocol"
         },
         "dydx": {
-          "funding_apr": 0.6356,
+          "funding_apr": 0.0,
           "interval_hours": 1.0,
-          "funding_rate": 7.2560975609756e-07,
+          "funding_rate": 0.0,
           "interval_basis": "protocol"
         },
         "hyperliquid": {
@@ -250,182 +218,8 @@
       }
     },
     {
-      "symbol": "TRX",
-      "price": 0.255239,
-      "funding_rate_8h": -0.0003402,
-      "funding_rate_raw": -0.0003402,
-      "interval_hours": 8.0,
-      "funding_apr": -37.2519,
-      "regime": "SHORT_SQUEEZE_RISK",
-      "score_modifier": 1.0,
-      "modifier_reason": "shorts paying -37% APR but RSI 6.5 is at or below 45 \u2014 downtrend, not squeeze",
-      "rsi7": 6.54,
-      "price_chg_24h": -9.08523,
-      "venue": "gateio",
-      "venues_n": 5,
-      "apr_spread": 43.1736,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 34617959.18,
-      "severity": 0.8069,
-      "apr_trail": -10.7498,
-      "score_modifier_trail": 1.0,
-      "trail_n": 7,
-      "pos_share": 0.143,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": -37.2519,
-          "interval_hours": 8.0,
-          "funding_rate": -0.0003402,
-          "interval_basis": "reported"
-        },
-        "kraken": {
-          "funding_apr": -32.0631,
-          "interval_hours": 1.0,
-          "funding_rate": -3.660175275567736e-05,
-          "interval_basis": "protocol"
-        },
-        "dydx": {
-          "funding_apr": 0.0,
-          "interval_hours": 1.0,
-          "funding_rate": 0.0,
-          "interval_basis": "protocol"
-        },
-        "hyperliquid": {
-          "funding_apr": -43.1736,
-          "interval_hours": 1.0,
-          "funding_rate": -4.92849e-05,
-          "interval_basis": "protocol"
-        },
-        "xoomar": {
-          "funding_apr": -33.4139,
-          "interval_hours": 8.0,
-          "funding_rate": -0.00030515,
-          "interval_basis": "assumed"
-        }
-      }
-    },
-    {
-      "symbol": "ALGO",
-      "price": 0.117541,
-      "funding_rate_8h": -0.0002759,
-      "funding_rate_raw": -0.0002759,
-      "interval_hours": 8.0,
-      "funding_apr": -30.2111,
-      "regime": "SHORT_SQUEEZE_RISK",
-      "score_modifier": 1.0965,
-      "modifier_reason": "shorts paying -30% APR with RSI 65.7 \u2014 squeeze asymmetry, severity 0.64, confirmation 1.00",
-      "rsi7": 65.68,
-      "price_chg_24h": 18.16774,
-      "venue": "gateio",
-      "venues_n": 5,
-      "apr_spread": 970.9905,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 766165.97,
-      "severity": 0.6436,
-      "apr_trail": -1.9929,
-      "score_modifier_trail": 1.0,
-      "trail_n": 1,
-      "pos_share": 0.0,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": -30.2111,
-          "interval_hours": 8.0,
-          "funding_rate": -0.0002759,
-          "interval_basis": "reported"
-        },
-        "kraken": {
-          "funding_apr": -30.1146,
-          "interval_hours": 1.0,
-          "funding_rate": -3.4377349878012575e-05,
-          "interval_basis": "protocol"
-        },
-        "dydx": {
-          "funding_apr": 1.2953,
-          "interval_hours": 1.0,
-          "funding_rate": 1.47865853658537e-06,
-          "interval_basis": "protocol"
-        },
-        "hyperliquid": {
-          "funding_apr": -43.3065,
-          "interval_hours": 1.0,
-          "funding_rate": -4.94366e-05,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": 927.684,
-          "interval_hours": 1.0,
-          "funding_rate": 0.001059,
-          "interval_basis": "protocol"
-        }
-      }
-    },
-    {
-      "symbol": "NEAR",
-      "price": 2.61,
-      "funding_rate_8h": -4.48e-05,
-      "funding_rate_raw": -4.48e-05,
-      "interval_hours": 8.0,
-      "funding_apr": -4.9056,
-      "regime": "MILD_INVERSION",
-      "score_modifier": 1.0,
-      "modifier_reason": "mild inversion carry at -5% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 24.77,
-      "price_chg_24h": -19.57386,
-      "venue": "gateio",
-      "venues_n": 6,
-      "apr_spread": 56.5896,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 43159298.75,
-      "severity": 0.0,
-      "apr_trail": -3.3429,
-      "score_modifier_trail": 1.0,
-      "trail_n": 7,
-      "pos_share": 0.143,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": -4.9056,
-          "interval_hours": 8.0,
-          "funding_rate": -4.48e-05,
-          "interval_basis": "reported"
-        },
-        "kraken": {
-          "funding_apr": 6.2411,
-          "interval_hours": 1.0,
-          "funding_rate": 7.124511078435513e-06,
-          "interval_basis": "protocol"
-        },
-        "dydx": {
-          "funding_apr": 0.0,
-          "interval_hours": 1.0,
-          "funding_rate": 0.0,
-          "interval_basis": "protocol"
-        },
-        "hyperliquid": {
-          "funding_apr": 10.95,
-          "interval_hours": 1.0,
-          "funding_rate": 1.25e-05,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": 51.684,
-          "interval_hours": 1.0,
-          "funding_rate": 5.9e-05,
-          "interval_basis": "protocol"
-        },
-        "xoomar": {
-          "funding_apr": 7.1832,
-          "interval_hours": 8.0,
-          "funding_rate": 6.56e-05,
-          "interval_basis": "assumed"
-        }
-      }
-    },
-    {
-      "symbol": "RLUSD",
-      "price": 0.999897,
+      "symbol": "FIGR_HELOC",
+      "price": 1.024,
       "funding_rate_8h": null,
       "funding_rate_raw": null,
       "interval_hours": null,
@@ -433,8 +227,8 @@
       "regime": null,
       "score_modifier": 1.0,
       "modifier_reason": "no funding feed",
-      "rsi7": 42.57,
-      "price_chg_24h": -0.00381,
+      "rsi7": 43.94,
+      "price_chg_24h": null,
       "venue": null,
       "venues_n": null,
       "apr_spread": null,
@@ -449,101 +243,193 @@
       "by_venue": {}
     },
     {
-      "symbol": "SOL",
-      "price": 54.76,
-      "funding_rate_8h": -6.74e-05,
-      "funding_rate_raw": -6.74e-05,
+      "symbol": "TRX",
+      "price": 0.282582,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 0.0001,
       "interval_hours": 8.0,
-      "funding_apr": -7.3803,
-      "regime": "MILD_INVERSION",
+      "funding_apr": 10.95,
+      "regime": "NEUTRAL",
       "score_modifier": 1.0,
-      "modifier_reason": "mild inversion carry at -7% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 7.01,
-      "price_chg_24h": -14.6918,
-      "venue": "gateio",
-      "venues_n": 6,
-      "apr_spread": 98.6414,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 40.18,
+      "price_chg_24h": 0.42965,
+      "venue": "binance",
+      "venues_n": 7,
+      "apr_spread": 31.6558,
       "interval_basis": "reported",
       "gap_filled": false,
-      "oi_usd": 243340416.72,
+      "oi_usd": 51063780.98,
       "severity": 0.0,
-      "apr_trail": -2.9925,
+      "apr_trail": -14.3508,
       "score_modifier_trail": 1.0,
       "trail_n": 7,
-      "pos_share": 0.286,
+      "pos_share": 0.143,
       "by_venue": {
-        "gateio": {
-          "funding_apr": -7.3803,
+        "binance": {
+          "funding_apr": 10.95,
           "interval_hours": 8.0,
-          "funding_rate": -6.74e-05,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 8.0592,
+          "interval_hours": 8.0,
+          "funding_rate": 7.36e-05,
           "interval_basis": "reported"
         },
         "kraken": {
-          "funding_apr": -11.9174,
+          "funding_apr": 31.6558,
           "interval_hours": 1.0,
-          "funding_rate": -1.3604320084141538e-05,
+          "funding_rate": 3.613670562900811e-05,
           "interval_basis": "protocol"
         },
         "dydx": {
-          "funding_apr": 1.728,
+          "funding_apr": 0.0,
           "interval_hours": 1.0,
-          "funding_rate": 1.97256097560976e-06,
+          "funding_rate": 0.0,
           "interval_basis": "protocol"
         },
         "hyperliquid": {
-          "funding_apr": 5.8231,
+          "funding_apr": 10.95,
           "interval_hours": 1.0,
-          "funding_rate": 6.6474e-06,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": 86.724,
-          "interval_hours": 1.0,
-          "funding_rate": 9.9e-05,
+          "funding_rate": 1.25e-05,
           "interval_basis": "protocol"
         },
         "xoomar": {
-          "funding_apr": 0.5157,
+          "funding_apr": 10.95,
           "interval_hours": 8.0,
-          "funding_rate": 4.71e-06,
+          "funding_rate": 0.0001,
+          "interval_basis": "assumed"
+        }
+      }
+    },
+    {
+      "symbol": "ETH",
+      "price": 1562.14,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 0.0001,
+      "interval_hours": 8.0,
+      "funding_apr": 10.95,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 36.44,
+      "price_chg_24h": 8.49276,
+      "venue": "binance",
+      "venues_n": 8,
+      "apr_spread": 26.4248,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 1369645068.36,
+      "severity": 0.0,
+      "apr_trail": -1.2811,
+      "score_modifier_trail": 1.0,
+      "trail_n": 7,
+      "pos_share": 0.571,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 9.8539,
+          "interval_hours": 8.0,
+          "funding_rate": 8.999e-05,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": 12.3618,
+          "interval_hours": 1.0,
+          "funding_rate": 1.4111630132104073e-05,
+          "interval_basis": "protocol"
+        },
+        "dydx": {
+          "funding_apr": 36.2787,
+          "interval_hours": 1.0,
+          "funding_rate": 4.14140625e-05,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": 10.95,
+          "interval_hours": 1.0,
+          "funding_rate": 1.25e-05,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": 34.164,
+          "interval_hours": 1.0,
+          "funding_rate": 3.9e-05,
+          "interval_basis": "protocol"
+        },
+        "xoomar": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
           "interval_basis": "assumed"
         }
       }
     },
     {
       "symbol": "LINK",
-      "price": 7.04,
-      "funding_rate_8h": 5.06e-05,
-      "funding_rate_raw": 5.06e-05,
+      "price": 7.98,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 0.0001,
       "interval_hours": 8.0,
-      "funding_apr": 5.5407,
+      "funding_apr": 10.95,
       "regime": "NEUTRAL",
       "score_modifier": 1.0,
-      "modifier_reason": "neutral carry at 6% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 9.56,
-      "price_chg_24h": -15.43172,
-      "venue": "gateio",
-      "venues_n": 6,
-      "apr_spread": 101.6546,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 33.55,
+      "price_chg_24h": 5.54058,
+      "venue": "binance",
+      "venues_n": 8,
+      "apr_spread": 86.4698,
       "interval_basis": "reported",
       "gap_filled": false,
-      "oi_usd": 19885412.17,
+      "oi_usd": 42279663.59,
       "severity": 0.0,
-      "apr_trail": -1.3343,
+      "apr_trail": -0.1987,
       "score_modifier_trail": 1.0,
       "trail_n": 7,
-      "pos_share": 0.429,
+      "pos_share": 0.571,
       "by_venue": {
-        "gateio": {
-          "funding_apr": 5.5407,
+        "binance": {
+          "funding_apr": 10.95,
           "interval_hours": 8.0,
-          "funding_rate": 5.06e-05,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": -2.7342,
+          "interval_hours": 8.0,
+          "funding_rate": -2.497e-05,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": -4.7851,
+          "interval_hours": 8.0,
+          "funding_rate": -4.37e-05,
           "interval_basis": "reported"
         },
         "kraken": {
-          "funding_apr": -25.4426,
+          "funding_apr": -10.2578,
           "interval_hours": 1.0,
-          "funding_rate": -2.9044084468026732e-05,
+          "funding_rate": -1.1709779732594412e-05,
           "interval_basis": "protocol"
         },
         "dydx": {
@@ -565,78 +451,16 @@
           "interval_basis": "protocol"
         },
         "xoomar": {
-          "funding_apr": 7.3321,
-          "interval_hours": 8.0,
-          "funding_rate": 6.696e-05,
-          "interval_basis": "assumed"
-        }
-      }
-    },
-    {
-      "symbol": "BNB",
-      "price": 415.32,
-      "funding_rate_8h": 5.62e-05,
-      "funding_rate_raw": 5.62e-05,
-      "interval_hours": 8.0,
-      "funding_apr": 6.1539,
-      "regime": "NEUTRAL",
-      "score_modifier": 1.0,
-      "modifier_reason": "neutral carry at 6% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 5.04,
-      "price_chg_24h": -16.61793,
-      "venue": "gateio",
-      "venues_n": 6,
-      "apr_spread": 293.0354,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 101199154.22,
-      "severity": 0.0,
-      "apr_trail": 5.2685,
-      "score_modifier_trail": 1.0,
-      "trail_n": 7,
-      "pos_share": 0.714,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": 6.1539,
-          "interval_hours": 8.0,
-          "funding_rate": 5.62e-05,
-          "interval_basis": "reported"
-        },
-        "kraken": {
-          "funding_apr": 26.2832,
-          "interval_hours": 1.0,
-          "funding_rate": 3.00036825200973e-05,
-          "interval_basis": "protocol"
-        },
-        "dydx": {
-          "funding_apr": 0.4246,
-          "interval_hours": 1.0,
-          "funding_rate": 4.8475609756098e-07,
-          "interval_basis": "protocol"
-        },
-        "hyperliquid": {
           "funding_apr": 10.95,
-          "interval_hours": 1.0,
-          "funding_rate": 1.25e-05,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": 293.46,
-          "interval_hours": 1.0,
-          "funding_rate": 0.000335,
-          "interval_basis": "protocol"
-        },
-        "xoomar": {
-          "funding_apr": 0.0,
           "interval_hours": 8.0,
-          "funding_rate": 0.0,
+          "funding_rate": 0.0001,
           "interval_basis": "assumed"
         }
       }
     },
     {
-      "symbol": "U",
-      "price": 0.999146,
+      "symbol": "LEO",
+      "price": 8.93,
       "funding_rate_8h": null,
       "funding_rate_raw": null,
       "interval_hours": null,
@@ -644,8 +468,8 @@
       "regime": null,
       "score_modifier": 1.0,
       "modifier_reason": "no funding feed",
-      "rsi7": 49.69,
-      "price_chg_24h": 0.03709,
+      "rsi7": 38.35,
+      "price_chg_24h": -0.59247,
       "venue": null,
       "venues_n": null,
       "apr_spread": null,
@@ -660,45 +484,57 @@
       "by_venue": {}
     },
     {
-      "symbol": "ETH",
-      "price": 1299.05,
-      "funding_rate_8h": -0.0001028,
-      "funding_rate_raw": -0.0001028,
+      "symbol": "SOL",
+      "price": 60.36,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 0.0001,
       "interval_hours": 8.0,
-      "funding_apr": -11.2566,
-      "regime": "MILD_INVERSION",
+      "funding_apr": 10.95,
+      "regime": "NEUTRAL",
       "score_modifier": 1.0,
-      "modifier_reason": "mild inversion carry at -11% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 1.94,
-      "price_chg_24h": -16.44887,
-      "venue": "gateio",
-      "venues_n": 6,
-      "apr_spread": 45.4206,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 26.4,
+      "price_chg_24h": 9.12441,
+      "venue": "binance",
+      "venues_n": 8,
+      "apr_spread": 81.2506,
       "interval_basis": "reported",
       "gap_filled": false,
-      "oi_usd": 544663105.16,
+      "oi_usd": 372873113.97,
       "severity": 0.0,
-      "apr_trail": -0.6429,
+      "apr_trail": -0.9339,
       "score_modifier_trail": 1.0,
       "trail_n": 7,
-      "pos_share": 0.571,
+      "pos_share": 0.286,
       "by_venue": {
-        "gateio": {
-          "funding_apr": -11.2566,
+        "binance": {
+          "funding_apr": 10.95,
           "interval_hours": 8.0,
-          "funding_rate": -0.0001028,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
           "interval_basis": "reported"
         },
         "kraken": {
-          "funding_apr": 0.6378,
+          "funding_apr": 5.4734,
           "interval_hours": 1.0,
-          "funding_rate": 7.281124287801175e-07,
+          "funding_rate": 6.248207181863644e-06,
           "interval_basis": "protocol"
         },
         "dydx": {
-          "funding_apr": -2.2194,
+          "funding_apr": 7.7471,
           "interval_hours": 1.0,
-          "funding_rate": -2.53353658536585e-06,
+          "funding_rate": 8.84375e-06,
           "interval_basis": "protocol"
         },
         "hyperliquid": {
@@ -708,22 +544,60 @@
           "interval_basis": "protocol"
         },
         "coinbase": {
-          "funding_apr": 34.164,
+          "funding_apr": 86.724,
           "interval_hours": 1.0,
-          "funding_rate": 3.9e-05,
+          "funding_rate": 9.9e-05,
           "interval_basis": "protocol"
         },
         "xoomar": {
-          "funding_apr": 1.2363,
+          "funding_apr": 10.95,
           "interval_hours": 8.0,
-          "funding_rate": 1.129e-05,
+          "funding_rate": 0.0001,
+          "interval_basis": "assumed"
+        }
+      }
+    },
+    {
+      "symbol": "PEPE",
+      "price": 4.18e-06,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 0.0001,
+      "interval_hours": 8.0,
+      "funding_apr": 10.95,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 56.85,
+      "price_chg_24h": 11.25862,
+      "venue": "gateio",
+      "venues_n": 2,
+      "apr_spread": null,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 43511003.91,
+      "severity": 0.0,
+      "apr_trail": -6.7014,
+      "score_modifier_trail": 1.0,
+      "trail_n": 7,
+      "pos_share": 0.429,
+      "by_venue": {
+        "gateio": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "xoomar": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
           "interval_basis": "assumed"
         }
       }
     },
     {
       "symbol": "WBT",
-      "price": 43.98,
+      "price": 49.4,
       "funding_rate_8h": null,
       "funding_rate_raw": null,
       "interval_hours": null,
@@ -731,8 +605,8 @@
       "regime": null,
       "score_modifier": 1.0,
       "modifier_reason": "no funding feed",
-      "rsi7": 1.25,
-      "price_chg_24h": -15.90072,
+      "rsi7": 24.99,
+      "price_chg_24h": 6.35561,
       "venue": null,
       "venues_n": null,
       "apr_spread": null,
@@ -748,274 +622,50 @@
     },
     {
       "symbol": "ADA",
-      "price": 0.117597,
-      "funding_rate_8h": -0.0004344,
-      "funding_rate_raw": -0.0004344,
+      "price": 0.134918,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 0.0001,
       "interval_hours": 8.0,
-      "funding_apr": -47.5668,
-      "regime": "SHORT_SQUEEZE_RISK",
+      "funding_apr": 10.95,
+      "regime": "NEUTRAL",
       "score_modifier": 1.0,
-      "modifier_reason": "shorts paying -48% APR but RSI 3.6 is at or below 45 \u2014 downtrend, not squeeze",
-      "rsi7": 3.58,
-      "price_chg_24h": -13.9565,
-      "venue": "gateio",
-      "venues_n": 6,
-      "apr_spread": 98.5213,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 33.76,
+      "price_chg_24h": 6.70945,
+      "venue": "binance",
+      "venues_n": 8,
+      "apr_spread": 28.5722,
       "interval_basis": "reported",
       "gap_filled": false,
-      "oi_usd": 15054063.47,
-      "severity": 0.927,
-      "apr_trail": 0.133,
-      "score_modifier_trail": 1.0,
-      "trail_n": 7,
-      "pos_share": 0.714,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": -47.5668,
-          "interval_hours": 8.0,
-          "funding_rate": -0.0004344,
-          "interval_basis": "reported"
-        },
-        "kraken": {
-          "funding_apr": -70.4893,
-          "interval_hours": 1.0,
-          "funding_rate": -8.046727882733869e-05,
-          "interval_basis": "protocol"
-        },
-        "dydx": {
-          "funding_apr": 0.0,
-          "interval_hours": 1.0,
-          "funding_rate": 0.0,
-          "interval_basis": "protocol"
-        },
-        "hyperliquid": {
-          "funding_apr": -16.5362,
-          "interval_hours": 1.0,
-          "funding_rate": -1.88769e-05,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": 28.032,
-          "interval_hours": 1.0,
-          "funding_rate": 3.2e-05,
-          "interval_basis": "protocol"
-        },
-        "xoomar": {
-          "funding_apr": -35.2032,
-          "interval_hours": 8.0,
-          "funding_rate": -0.00032149,
-          "interval_basis": "assumed"
-        }
-      }
-    },
-    {
-      "symbol": "XRP",
-      "price": 0.713521,
-      "funding_rate_8h": -1.61e-05,
-      "funding_rate_raw": -1.61e-05,
-      "interval_hours": 8.0,
-      "funding_apr": -1.763,
-      "regime": "MILD_INVERSION",
-      "score_modifier": 1.0,
-      "modifier_reason": "mild inversion carry at -2% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 5.84,
-      "price_chg_24h": -11.07081,
-      "venue": "gateio",
-      "venues_n": 6,
-      "apr_spread": 51.695,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 65844201.78,
+      "oi_usd": 37145625.57,
       "severity": 0.0,
-      "apr_trail": -1.3375,
+      "apr_trail": -6.7562,
       "score_modifier_trail": 1.0,
       "trail_n": 7,
       "pos_share": 0.571,
       "by_venue": {
-        "gateio": {
-          "funding_apr": -1.763,
+        "binance": {
+          "funding_apr": 10.95,
           "interval_hours": 8.0,
-          "funding_rate": -1.61e-05,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 5.5407,
+          "interval_hours": 8.0,
+          "funding_rate": 5.06e-05,
           "interval_basis": "reported"
         },
         "kraken": {
-          "funding_apr": 17.0811,
+          "funding_apr": -0.5402,
           "interval_hours": 1.0,
-          "funding_rate": 1.9498952047422853e-05,
-          "interval_basis": "protocol"
-        },
-        "dydx": {
-          "funding_apr": 0.0,
-          "interval_hours": 1.0,
-          "funding_rate": 0.0,
-          "interval_basis": "protocol"
-        },
-        "hyperliquid": {
-          "funding_apr": 3.5775,
-          "interval_hours": 1.0,
-          "funding_rate": 4.0839e-06,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": 49.932,
-          "interval_hours": 1.0,
-          "funding_rate": 5.7e-05,
-          "interval_basis": "protocol"
-        },
-        "xoomar": {
-          "funding_apr": 9.7378,
-          "interval_hours": 8.0,
-          "funding_rate": 8.893e-05,
-          "interval_basis": "assumed"
-        }
-      }
-    },
-    {
-      "symbol": "UNI",
-      "price": 3.58,
-      "funding_rate_8h": -7.23e-05,
-      "funding_rate_raw": -7.23e-05,
-      "interval_hours": 8.0,
-      "funding_apr": -7.9168,
-      "regime": "MILD_INVERSION",
-      "score_modifier": 1.0,
-      "modifier_reason": "mild inversion carry at -8% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 7.68,
-      "price_chg_24h": -13.63412,
-      "venue": "gateio",
-      "venues_n": 6,
-      "apr_spread": 273.3448,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 19832636.81,
-      "severity": 0.0,
-      "apr_trail": 1.2624,
-      "score_modifier_trail": 1.0,
-      "trail_n": 7,
-      "pos_share": 0.429,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": -7.9168,
-          "interval_hours": 8.0,
-          "funding_rate": -7.23e-05,
-          "interval_basis": "reported"
-        },
-        "kraken": {
-          "funding_apr": -3.8607,
-          "interval_hours": 1.0,
-          "funding_rate": -4.40719451516037e-06,
-          "interval_basis": "protocol"
-        },
-        "dydx": {
-          "funding_apr": 0.0,
-          "interval_hours": 1.0,
-          "funding_rate": 0.0,
-          "interval_basis": "protocol"
-        },
-        "hyperliquid": {
-          "funding_apr": 6.8278,
-          "interval_hours": 1.0,
-          "funding_rate": 7.7943e-06,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": 265.428,
-          "interval_hours": 1.0,
-          "funding_rate": 0.000303,
-          "interval_basis": "protocol"
-        },
-        "xoomar": {
-          "funding_apr": 6.0378,
-          "interval_hours": 8.0,
-          "funding_rate": 5.514e-05,
-          "interval_basis": "assumed"
-        }
-      }
-    },
-    {
-      "symbol": "ENA",
-      "price": 0.084542,
-      "funding_rate_8h": -0.000118,
-      "funding_rate_raw": -5.9e-05,
-      "interval_hours": 4.0,
-      "funding_apr": -12.921,
-      "regime": "MILD_INVERSION",
-      "score_modifier": 1.0,
-      "modifier_reason": "mild inversion carry at -13% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 5.9,
-      "price_chg_24h": -11.39581,
-      "venue": "gateio",
-      "venues_n": 4,
-      "apr_spread": 881.2337,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 15033723.1,
-      "severity": 0.0,
-      "apr_trail": -4.1216,
-      "score_modifier_trail": 1.0,
-      "trail_n": 5,
-      "pos_share": 0.2,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": -12.921,
-          "interval_hours": 4.0,
-          "funding_rate": -5.9e-05,
-          "interval_basis": "reported"
-        },
-        "kraken": {
-          "funding_apr": -2.0384,
-          "interval_hours": 1.0,
-          "funding_rate": -2.3269842016211217e-06,
-          "interval_basis": "protocol"
-        },
-        "hyperliquid": {
-          "funding_apr": -22.7537,
-          "interval_hours": 1.0,
-          "funding_rate": -2.59745e-05,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": 858.48,
-          "interval_hours": 1.0,
-          "funding_rate": 0.00098,
-          "interval_basis": "protocol"
-        }
-      }
-    },
-    {
-      "symbol": "BTC",
-      "price": 42403,
-      "funding_rate_8h": -8.22e-05,
-      "funding_rate_raw": -8.22e-05,
-      "interval_hours": 8.0,
-      "funding_apr": -9.0009,
-      "regime": "MILD_INVERSION",
-      "score_modifier": 1.0,
-      "modifier_reason": "mild inversion carry at -9% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 1.08,
-      "price_chg_24h": -16.82007,
-      "venue": "gateio",
-      "venues_n": 6,
-      "apr_spread": 60.6849,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 1455330760.8,
-      "severity": 0.0,
-      "apr_trail": 4.0233,
-      "score_modifier_trail": 1.0,
-      "trail_n": 7,
-      "pos_share": 0.714,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": -9.0009,
-          "interval_hours": 8.0,
-          "funding_rate": -8.22e-05,
-          "interval_basis": "reported"
-        },
-        "kraken": {
-          "funding_apr": 22.1925,
-          "interval_hours": 1.0,
-          "funding_rate": 2.533394579765479e-05,
+          "funding_rate": -6.167104409706021e-07,
           "interval_basis": "protocol"
         },
         "dydx": {
@@ -1031,65 +681,77 @@
           "interval_basis": "protocol"
         },
         "coinbase": {
-          "funding_apr": 51.684,
+          "funding_apr": 28.032,
           "interval_hours": 1.0,
-          "funding_rate": 5.9e-05,
+          "funding_rate": 3.2e-05,
           "interval_basis": "protocol"
         },
         "xoomar": {
-          "funding_apr": 8.3034,
+          "funding_apr": 10.95,
           "interval_hours": 8.0,
-          "funding_rate": 7.583e-05,
+          "funding_rate": 0.0001,
           "interval_basis": "assumed"
         }
       }
     },
     {
       "symbol": "DOGE",
-      "price": 0.04258135,
-      "funding_rate_8h": -4.25e-05,
-      "funding_rate_raw": -4.25e-05,
+      "price": 0.050101,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 0.0001,
       "interval_hours": 8.0,
-      "funding_apr": -4.6538,
-      "regime": "MILD_INVERSION",
+      "funding_apr": 10.95,
+      "regime": "NEUTRAL",
       "score_modifier": 1.0,
-      "modifier_reason": "mild inversion carry at -5% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 6.26,
-      "price_chg_24h": -22.42647,
-      "venue": "gateio",
-      "venues_n": 6,
-      "apr_spread": 52.118,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 32.94,
+      "price_chg_24h": 9.23257,
+      "venue": "binance",
+      "venues_n": 8,
+      "apr_spread": 34.9784,
       "interval_basis": "reported",
       "gap_filled": false,
-      "oi_usd": 55981918.94,
+      "oi_usd": 52933650.79,
       "severity": 0.0,
-      "apr_trail": -1.1685,
+      "apr_trail": -0.8948,
       "score_modifier_trail": 1.0,
       "trail_n": 7,
       "pos_share": 0.429,
       "by_venue": {
-        "gateio": {
-          "funding_apr": -4.6538,
+        "binance": {
+          "funding_apr": 10.95,
           "interval_hours": 8.0,
-          "funding_rate": -4.25e-05,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
           "interval_basis": "reported"
         },
         "kraken": {
-          "funding_apr": -48.614,
+          "funding_apr": 25.5389,
           "interval_hours": 1.0,
-          "funding_rate": -5.549548088820827e-05,
+          "funding_rate": 2.9154017775788426e-05,
           "interval_basis": "protocol"
         },
         "dydx": {
-          "funding_apr": 0.0,
+          "funding_apr": 38.4824,
           "interval_hours": 1.0,
-          "funding_rate": 0.0,
+          "funding_rate": 4.39296875e-05,
           "interval_basis": "protocol"
         },
         "hyperliquid": {
-          "funding_apr": -22.8329,
+          "funding_apr": 10.95,
           "interval_hours": 1.0,
-          "funding_rate": -2.60649e-05,
+          "funding_rate": 1.25e-05,
           "interval_basis": "protocol"
         },
         "coinbase": {
@@ -1099,48 +761,1076 @@
           "interval_basis": "protocol"
         },
         "xoomar": {
-          "funding_apr": -7.6168,
+          "funding_apr": 10.95,
           "interval_hours": 8.0,
-          "funding_rate": -6.956e-05,
+          "funding_rate": 0.0001,
           "interval_basis": "assumed"
         }
       }
     },
     {
-      "symbol": "PUMP",
-      "price": 0.00210986,
-      "funding_rate_8h": 1.36e-05,
-      "funding_rate_raw": 6.8e-06,
-      "interval_hours": 4.0,
-      "funding_apr": 1.4892,
+      "symbol": "XRP",
+      "price": 0.797542,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 0.0001,
+      "interval_hours": 8.0,
+      "funding_apr": 10.95,
       "regime": "NEUTRAL",
       "score_modifier": 1.0,
-      "modifier_reason": "neutral carry at 1% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 10.29,
-      "price_chg_24h": -16.96447,
-      "venue": "gateio",
-      "venues_n": 4,
-      "apr_spread": 589.986,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 28.23,
+      "price_chg_24h": 4.78193,
+      "venue": "binance",
+      "venues_n": 8,
+      "apr_spread": 49.932,
       "interval_basis": "reported",
       "gap_filled": false,
-      "oi_usd": 936969.65,
+      "oi_usd": 144194045.54,
       "severity": 0.0,
-      "apr_trail": 3.066,
+      "apr_trail": -0.4474,
       "score_modifier_trail": 1.0,
-      "trail_n": 3,
-      "pos_share": 0.667,
+      "trail_n": 7,
+      "pos_share": 0.571,
       "by_venue": {
-        "gateio": {
-          "funding_apr": 1.4892,
-          "interval_hours": 4.0,
-          "funding_rate": 6.8e-06,
+        "binance": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
           "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 4.5442,
+          "interval_hours": 8.0,
+          "funding_rate": 4.15e-05,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": 14.9216,
+          "interval_hours": 1.0,
+          "funding_rate": 1.703375826080009e-05,
+          "interval_basis": "protocol"
         },
         "dydx": {
           "funding_apr": 0.0,
           "interval_hours": 1.0,
           "funding_rate": 0.0,
           "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": 10.95,
+          "interval_hours": 1.0,
+          "funding_rate": 1.25e-05,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": 49.932,
+          "interval_hours": 1.0,
+          "funding_rate": 5.7e-05,
+          "interval_basis": "protocol"
+        },
+        "xoomar": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "assumed"
+        }
+      }
+    },
+    {
+      "symbol": "ZEC",
+      "price": 674.51,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 0.0001,
+      "interval_hours": 8.0,
+      "funding_apr": 10.95,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 27.91,
+      "price_chg_24h": 4.80447,
+      "venue": "binance",
+      "venues_n": 7,
+      "apr_spread": 86.724,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 70184161.54,
+      "severity": 0.0,
+      "apr_trail": 6.1883,
+      "score_modifier_trail": 1.0,
+      "trail_n": 7,
+      "pos_share": 0.857,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": 7.6049,
+          "interval_hours": 1.0,
+          "funding_rate": 8.681374937667069e-06,
+          "interval_basis": "protocol"
+        },
+        "dydx": {
+          "funding_apr": 0.0,
+          "interval_hours": 1.0,
+          "funding_rate": 0.0,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": 10.95,
+          "interval_hours": 1.0,
+          "funding_rate": 1.25e-05,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": 86.724,
+          "interval_hours": 1.0,
+          "funding_rate": 9.9e-05,
+          "interval_basis": "protocol"
+        }
+      }
+    },
+    {
+      "symbol": "BTC",
+      "price": 47144,
+      "funding_rate_8h": 8.612e-05,
+      "funding_rate_raw": 8.612e-05,
+      "interval_hours": 8.0,
+      "funding_apr": 9.4301,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 9% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 20.45,
+      "price_chg_24h": 5.92367,
+      "venue": "binance",
+      "venues_n": 8,
+      "apr_spread": 53.9014,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 3184811221.61,
+      "severity": 0.0,
+      "apr_trail": 2.9096,
+      "score_modifier_trail": 1.0,
+      "trail_n": 7,
+      "pos_share": 0.714,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 9.4301,
+          "interval_hours": 8.0,
+          "funding_rate": 8.612e-05,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": 10.9028,
+          "interval_hours": 1.0,
+          "funding_rate": 1.2446140667924665e-05,
+          "interval_basis": "protocol"
+        },
+        "dydx": {
+          "funding_apr": 31.7961,
+          "interval_hours": 1.0,
+          "funding_rate": 3.6296875e-05,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": -2.2174,
+          "interval_hours": 1.0,
+          "funding_rate": -2.5313e-06,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": 51.684,
+          "interval_hours": 1.0,
+          "funding_rate": 5.9e-05,
+          "interval_basis": "protocol"
+        },
+        "xoomar": {
+          "funding_apr": 9.4104,
+          "interval_hours": 8.0,
+          "funding_rate": 8.594e-05,
+          "interval_basis": "assumed"
+        }
+      }
+    },
+    {
+      "symbol": "BNB",
+      "price": 454.32,
+      "funding_rate_8h": 0.00016386,
+      "funding_rate_raw": 0.00016386,
+      "interval_hours": 8.0,
+      "funding_apr": 17.9427,
+      "regime": "ELEVATED",
+      "score_modifier": 0.9873,
+      "modifier_reason": "longs paying 18% APR, on a +4.6% 24h move \u2014 severity 0.12, confirmation 0.73",
+      "rsi7": 22.34,
+      "price_chg_24h": 4.60974,
+      "venue": "binance",
+      "venues_n": 8,
+      "apr_spread": 282.51,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 87583398.43,
+      "severity": -0.1161,
+      "apr_trail": 4.5834,
+      "score_modifier_trail": 1.0,
+      "trail_n": 7,
+      "pos_share": 0.714,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 17.9427,
+          "interval_hours": 8.0,
+          "funding_rate": 0.00016386,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": 19.9665,
+          "interval_hours": 1.0,
+          "funding_rate": 2.2792781983830677e-05,
+          "interval_basis": "protocol"
+        },
+        "dydx": {
+          "funding_apr": 54.0109,
+          "interval_hours": 1.0,
+          "funding_rate": 6.165625e-05,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": 10.95,
+          "interval_hours": 1.0,
+          "funding_rate": 1.25e-05,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": 293.46,
+          "interval_hours": 1.0,
+          "funding_rate": 0.000335,
+          "interval_basis": "protocol"
+        },
+        "xoomar": {
+          "funding_apr": 17.9766,
+          "interval_hours": 8.0,
+          "funding_rate": 0.00016417,
+          "interval_basis": "assumed"
+        }
+      }
+    },
+    {
+      "symbol": "STRK",
+      "price": 0.04658432,
+      "funding_rate_8h": -0.00028202,
+      "funding_rate_raw": -0.00014101,
+      "interval_hours": 4.0,
+      "funding_apr": -30.8812,
+      "regime": "SHORT_SQUEEZE_RISK",
+      "score_modifier": 1.0,
+      "modifier_reason": "shorts paying -31% APR but RSI 34.5 is at or below 45 \u2014 downtrend, not squeeze",
+      "rsi7": 34.55,
+      "price_chg_24h": 13.21697,
+      "venue": "binance",
+      "venues_n": 6,
+      "apr_spread": 652.8033,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 24469797.2,
+      "severity": 0.6629,
+      "apr_trail": null,
+      "score_modifier_trail": 1.0,
+      "trail_n": null,
+      "pos_share": null,
+      "by_venue": {
+        "binance": {
+          "funding_apr": -30.8812,
+          "interval_hours": 4.0,
+          "funding_rate": -0.00014101,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": -4.1041,
+          "interval_hours": 4.0,
+          "funding_rate": -1.874e-05,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": -19.4691,
+          "interval_hours": 4.0,
+          "funding_rate": -8.89e-05,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": -36.0993,
+          "interval_hours": 1.0,
+          "funding_rate": -4.120927806771458e-05,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": 2.1734,
+          "interval_hours": 1.0,
+          "funding_rate": 2.481e-06,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": 616.704,
+          "interval_hours": 1.0,
+          "funding_rate": 0.000704,
+          "interval_basis": "protocol"
+        }
+      }
+    },
+    {
+      "symbol": "ENA",
+      "price": 0.123342,
+      "funding_rate_8h": 9.012e-05,
+      "funding_rate_raw": 4.506e-05,
+      "interval_hours": 4.0,
+      "funding_apr": 9.8681,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 10% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 49.66,
+      "price_chg_24h": 8.37272,
+      "venue": "binance",
+      "venues_n": 6,
+      "apr_spread": 875.2219,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 50978399.29,
+      "severity": 0.0,
+      "apr_trail": -3.9026,
+      "score_modifier_trail": 1.0,
+      "trail_n": 5,
+      "pos_share": 0.2,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 9.8681,
+          "interval_hours": 4.0,
+          "funding_rate": 4.506e-05,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 4.0,
+          "funding_rate": 5e-05,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": -10.7748,
+          "interval_hours": 4.0,
+          "funding_rate": -4.92e-05,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": -16.7419,
+          "interval_hours": 1.0,
+          "funding_rate": -1.911170170302725e-05,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": 10.95,
+          "interval_hours": 1.0,
+          "funding_rate": 1.25e-05,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": 858.48,
+          "interval_hours": 1.0,
+          "funding_rate": 0.00098,
+          "interval_basis": "protocol"
+        }
+      }
+    },
+    {
+      "symbol": "XLM",
+      "price": 0.120259,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 0.0001,
+      "interval_hours": 8.0,
+      "funding_apr": 10.95,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 37.36,
+      "price_chg_24h": 3.34643,
+      "venue": "binance",
+      "venues_n": 6,
+      "apr_spread": 186.2813,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 18582856.97,
+      "severity": 0.0,
+      "apr_trail": -6.4558,
+      "score_modifier_trail": 1.0,
+      "trail_n": 7,
+      "pos_share": 0.143,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": -8.7929,
+          "interval_hours": 8.0,
+          "funding_rate": -8.03e-05,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": -11.0813,
+          "interval_hours": 1.0,
+          "funding_rate": -1.2649856090253734e-05,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": 10.0636,
+          "interval_hours": 1.0,
+          "funding_rate": 1.14881e-05,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": 175.2,
+          "interval_hours": 1.0,
+          "funding_rate": 0.0002,
+          "interval_basis": "protocol"
+        }
+      }
+    },
+    {
+      "symbol": "WLD",
+      "price": 0.257519,
+      "funding_rate_8h": 4.594e-05,
+      "funding_rate_raw": 4.594e-05,
+      "interval_hours": 8.0,
+      "funding_apr": 5.0304,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 5% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 29.39,
+      "price_chg_24h": 15.90981,
+      "venue": "binance",
+      "venues_n": 6,
+      "apr_spread": 525.0296,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 36130768.92,
+      "severity": 0.0,
+      "apr_trail": -42.7323,
+      "score_modifier_trail": 1.0,
+      "trail_n": 2,
+      "pos_share": 0.0,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 5.0304,
+          "interval_hours": 8.0,
+          "funding_rate": 4.594e-05,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": 16.9496,
+          "interval_hours": 1.0,
+          "funding_rate": 1.934882014251752e-05,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": -3.8411,
+          "interval_hours": 1.0,
+          "funding_rate": -4.3848e-06,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": -508.08,
+          "interval_hours": 1.0,
+          "funding_rate": -0.00058,
+          "interval_basis": "protocol"
+        }
+      }
+    },
+    {
+      "symbol": "SOFID",
+      "price": 0.999544,
+      "funding_rate_8h": null,
+      "funding_rate_raw": null,
+      "interval_hours": null,
+      "funding_apr": null,
+      "regime": null,
+      "score_modifier": 1.0,
+      "modifier_reason": "no funding feed",
+      "rsi7": null,
+      "price_chg_24h": 0.03002,
+      "venue": null,
+      "venues_n": null,
+      "apr_spread": null,
+      "interval_basis": null,
+      "gap_filled": false,
+      "oi_usd": null,
+      "severity": 0.0,
+      "apr_trail": null,
+      "score_modifier_trail": 1.0,
+      "trail_n": null,
+      "pos_share": null,
+      "by_venue": {}
+    },
+    {
+      "symbol": "UNI",
+      "price": 4.42,
+      "funding_rate_8h": 4.444e-05,
+      "funding_rate_raw": 4.444e-05,
+      "interval_hours": 8.0,
+      "funding_apr": 4.8662,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 5% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 36.47,
+      "price_chg_24h": 10.14258,
+      "venue": "binance",
+      "venues_n": 8,
+      "apr_spread": 282.5083,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 29163060.74,
+      "severity": 0.0,
+      "apr_trail": 0.9761,
+      "score_modifier_trail": 1.0,
+      "trail_n": 7,
+      "pos_share": 0.429,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 4.8662,
+          "interval_hours": 8.0,
+          "funding_rate": 4.444e-05,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 5.3765,
+          "interval_hours": 8.0,
+          "funding_rate": 4.91e-05,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": 2.0563,
+          "interval_hours": 1.0,
+          "funding_rate": 2.3473374382862125e-06,
+          "interval_basis": "protocol"
+        },
+        "dydx": {
+          "funding_apr": 0.0,
+          "interval_hours": 1.0,
+          "funding_rate": 0.0,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": -17.0803,
+          "interval_hours": 1.0,
+          "funding_rate": -1.94981e-05,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": 265.428,
+          "interval_hours": 1.0,
+          "funding_rate": 0.000303,
+          "interval_basis": "protocol"
+        },
+        "xoomar": {
+          "funding_apr": 4.9209,
+          "interval_hours": 8.0,
+          "funding_rate": 4.494e-05,
+          "interval_basis": "assumed"
+        }
+      }
+    },
+    {
+      "symbol": "RLUSD",
+      "price": 0.999848,
+      "funding_rate_8h": null,
+      "funding_rate_raw": null,
+      "interval_hours": null,
+      "funding_apr": null,
+      "regime": null,
+      "score_modifier": 1.0,
+      "modifier_reason": "no funding feed",
+      "rsi7": 36.65,
+      "price_chg_24h": 0.01841,
+      "venue": null,
+      "venues_n": null,
+      "apr_spread": null,
+      "interval_basis": null,
+      "gap_filled": false,
+      "oi_usd": null,
+      "severity": 0.0,
+      "apr_trail": null,
+      "score_modifier_trail": 1.0,
+      "trail_n": null,
+      "pos_share": null,
+      "by_venue": {}
+    },
+    {
+      "symbol": "PONS",
+      "price": 0.15409,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 5e-05,
+      "interval_hours": 4.0,
+      "funding_apr": 10.95,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 23.87,
+      "price_chg_24h": 10.85144,
+      "venue": "binance",
+      "venues_n": 5,
+      "apr_spread": 196.5113,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 10182797.45,
+      "severity": 0.0,
+      "apr_trail": null,
+      "score_modifier_trail": 1.0,
+      "trail_n": null,
+      "pos_share": null,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 10.95,
+          "interval_hours": 4.0,
+          "funding_rate": 5e-05,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 4.0,
+          "funding_rate": 5e-05,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 201.5895,
+          "interval_hours": 4.0,
+          "funding_rate": 0.0009205,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": 5.0782,
+          "interval_hours": 1.0,
+          "funding_rate": 5.7970449246655405e-06,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": 10.95,
+          "interval_hours": 1.0,
+          "funding_rate": 1.25e-05,
+          "interval_basis": "protocol"
+        }
+      }
+    },
+    {
+      "symbol": "NVDAB",
+      "price": 141.3,
+      "funding_rate_8h": null,
+      "funding_rate_raw": null,
+      "interval_hours": null,
+      "funding_apr": null,
+      "regime": null,
+      "score_modifier": 1.0,
+      "modifier_reason": "no funding feed",
+      "rsi7": null,
+      "price_chg_24h": 2.77332,
+      "venue": null,
+      "venues_n": null,
+      "apr_spread": null,
+      "interval_basis": null,
+      "gap_filled": false,
+      "oi_usd": null,
+      "severity": 0.0,
+      "apr_trail": null,
+      "score_modifier_trail": 1.0,
+      "trail_n": null,
+      "pos_share": null,
+      "by_venue": {}
+    },
+    {
+      "symbol": "AAVE",
+      "price": 96.06,
+      "funding_rate_8h": -9.771e-05,
+      "funding_rate_raw": -9.771e-05,
+      "interval_hours": 8.0,
+      "funding_apr": -10.6992,
+      "regime": "MILD_INVERSION",
+      "score_modifier": 1.0,
+      "modifier_reason": "mild inversion carry at -11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 44.6,
+      "price_chg_24h": 4.25501,
+      "venue": "binance",
+      "venues_n": 8,
+      "apr_spread": 604.5915,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 30664078.11,
+      "severity": 0.0,
+      "apr_trail": -0.7258,
+      "score_modifier_trail": 1.0,
+      "trail_n": 7,
+      "pos_share": 0.286,
+      "by_venue": {
+        "binance": {
+          "funding_apr": -10.6992,
+          "interval_hours": 8.0,
+          "funding_rate": -9.771e-05,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": -14.0149,
+          "interval_hours": 8.0,
+          "funding_rate": -0.00012799,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": -10.3477,
+          "interval_hours": 8.0,
+          "funding_rate": -9.45e-05,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": -17.6715,
+          "interval_hours": 1.0,
+          "funding_rate": -2.0172977061177743e-05,
+          "interval_basis": "protocol"
+        },
+        "dydx": {
+          "funding_apr": 0.0,
+          "interval_hours": 1.0,
+          "funding_rate": 0.0,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": -0.1637,
+          "interval_hours": 1.0,
+          "funding_rate": -1.869e-07,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": 586.92,
+          "interval_hours": 1.0,
+          "funding_rate": 0.00067,
+          "interval_basis": "protocol"
+        },
+        "xoomar": {
+          "funding_apr": -10.6631,
+          "interval_hours": 8.0,
+          "funding_rate": -9.738e-05,
+          "interval_basis": "assumed"
+        }
+      }
+    },
+    {
+      "symbol": "LTC",
+      "price": 42.92,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 0.0001,
+      "interval_hours": 8.0,
+      "funding_apr": 10.95,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 41.38,
+      "price_chg_24h": 5.36095,
+      "venue": "binance",
+      "venues_n": 8,
+      "apr_spread": 83.22,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 43788092.15,
+      "severity": 0.0,
+      "apr_trail": 0.5146,
+      "score_modifier_trail": 1.0,
+      "trail_n": 3,
+      "pos_share": 0.333,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 1.6097,
+          "interval_hours": 8.0,
+          "funding_rate": 1.47e-05,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": 8.1318,
+          "interval_hours": 1.0,
+          "funding_rate": 9.28287865416492e-06,
+          "interval_basis": "protocol"
+        },
+        "dydx": {
+          "funding_apr": 0.0,
+          "interval_hours": 1.0,
+          "funding_rate": 0.0,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": 10.95,
+          "interval_hours": 1.0,
+          "funding_rate": 1.25e-05,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": 83.22,
+          "interval_hours": 1.0,
+          "funding_rate": 9.5e-05,
+          "interval_basis": "protocol"
+        },
+        "xoomar": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "assumed"
+        }
+      }
+    },
+    {
+      "symbol": "U",
+      "price": 0.999788,
+      "funding_rate_8h": null,
+      "funding_rate_raw": null,
+      "interval_hours": null,
+      "funding_apr": null,
+      "regime": null,
+      "score_modifier": 1.0,
+      "modifier_reason": "no funding feed",
+      "rsi7": 58.36,
+      "price_chg_24h": 0.01018,
+      "venue": null,
+      "venues_n": null,
+      "apr_spread": null,
+      "interval_basis": null,
+      "gap_filled": false,
+      "oi_usd": null,
+      "severity": 0.0,
+      "apr_trail": null,
+      "score_modifier_trail": 1.0,
+      "trail_n": null,
+      "pos_share": null,
+      "by_venue": {}
+    },
+    {
+      "symbol": "ARB",
+      "price": 0.110572,
+      "funding_rate_8h": 7.955e-05,
+      "funding_rate_raw": 7.955e-05,
+      "interval_hours": 8.0,
+      "funding_apr": 8.7107,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 9% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 32.9,
+      "price_chg_24h": 6.52198,
+      "venue": "binance",
+      "venues_n": 7,
+      "apr_spread": 337.6784,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 12598482.71,
+      "severity": 0.0,
+      "apr_trail": -3.7194,
+      "score_modifier_trail": 1.0,
+      "trail_n": 3,
+      "pos_share": 0.333,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 8.7107,
+          "interval_hours": 8.0,
+          "funding_rate": 7.955e-05,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": 31.0784,
+          "interval_hours": 1.0,
+          "funding_rate": 3.547758615200506e-05,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": 10.95,
+          "interval_hours": 1.0,
+          "funding_rate": 1.25e-05,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": -306.6,
+          "interval_hours": 1.0,
+          "funding_rate": -0.00035,
+          "interval_basis": "protocol"
+        },
+        "xoomar": {
+          "funding_apr": 8.7786,
+          "interval_hours": 8.0,
+          "funding_rate": 8.017e-05,
+          "interval_basis": "assumed"
+        }
+      }
+    },
+    {
+      "symbol": "BTW",
+      "price": 3.56,
+      "funding_rate_8h": -0.01253264,
+      "funding_rate_raw": -0.00156658,
+      "interval_hours": 1.0,
+      "funding_apr": -1372.3241,
+      "regime": "SHORT_SQUEEZE_RISK",
+      "score_modifier": 1.15,
+      "modifier_reason": "shorts paying -1372% APR with RSI 90.2 \u2014 squeeze asymmetry, severity 1.00, confirmation 1.00",
+      "rsi7": 90.21,
+      "price_chg_24h": 0.52201,
+      "venue": "binance",
+      "venues_n": 3,
+      "apr_spread": 727.61,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 11758794.13,
+      "severity": 1.0,
+      "apr_trail": -3.6855,
+      "score_modifier_trail": 1.0,
+      "trail_n": 7,
+      "pos_share": 0.429,
+      "by_venue": {
+        "binance": {
+          "funding_apr": -1372.3241,
+          "interval_hours": 1.0,
+          "funding_rate": -0.00156658,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": -1637.0513,
+          "interval_hours": 1.0,
+          "funding_rate": -0.00186878,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": -909.4413,
+          "interval_hours": 4.0,
+          "funding_rate": -0.0041527,
+          "interval_basis": "reported"
+        }
+      }
+    },
+    {
+      "symbol": "PUMP",
+      "price": 0.00283259,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 5e-05,
+      "interval_hours": 4.0,
+      "funding_apr": 10.95,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 41.47,
+      "price_chg_24h": 8.19623,
+      "venue": "binance",
+      "venues_n": 4,
+      "apr_spread": 589.986,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 1714520.11,
+      "severity": 0.0,
+      "apr_trail": 4.0004,
+      "score_modifier_trail": 1.0,
+      "trail_n": 3,
+      "pos_share": 1.0,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 10.95,
+          "interval_hours": 4.0,
+          "funding_rate": 5e-05,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 10.95,
+          "interval_hours": 4.0,
+          "funding_rate": 5e-05,
+          "interval_basis": "reported"
         },
         "hyperliquid": {
           "funding_apr": 10.95,
@@ -1157,70 +1847,8 @@
       }
     },
     {
-      "symbol": "AAVE",
-      "price": 72.9,
-      "funding_rate_8h": -0.0001519,
-      "funding_rate_raw": -0.0001519,
-      "interval_hours": 8.0,
-      "funding_apr": -16.6331,
-      "regime": "SHORT_SQUEEZE_RISK",
-      "score_modifier": 1.0,
-      "modifier_reason": "shorts paying -17% APR but RSI 13.0 is at or below 45 \u2014 downtrend, not squeeze",
-      "rsi7": 12.96,
-      "price_chg_24h": -16.2079,
-      "venue": "gateio",
-      "venues_n": 6,
-      "apr_spread": 634.8254,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 19404184.78,
-      "severity": 0.0819,
-      "apr_trail": 0.9151,
-      "score_modifier_trail": 1.0,
-      "trail_n": 7,
-      "pos_share": 0.286,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": -16.6331,
-          "interval_hours": 8.0,
-          "funding_rate": -0.0001519,
-          "interval_basis": "reported"
-        },
-        "kraken": {
-          "funding_apr": -47.9054,
-          "interval_hours": 1.0,
-          "funding_rate": -5.468655407602098e-05,
-          "interval_basis": "protocol"
-        },
-        "dydx": {
-          "funding_apr": 0.0,
-          "interval_hours": 1.0,
-          "funding_rate": 0.0,
-          "interval_basis": "protocol"
-        },
-        "hyperliquid": {
-          "funding_apr": 10.95,
-          "interval_hours": 1.0,
-          "funding_rate": 1.25e-05,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": 586.92,
-          "interval_hours": 1.0,
-          "funding_rate": 0.00067,
-          "interval_basis": "protocol"
-        },
-        "xoomar": {
-          "funding_apr": 1.7619,
-          "interval_hours": 8.0,
-          "funding_rate": 1.609e-05,
-          "interval_basis": "assumed"
-        }
-      }
-    },
-    {
-      "symbol": "NVDAB",
-      "price": 131.81,
+      "symbol": "YLDS",
+      "price": 0.999739,
       "funding_rate_8h": null,
       "funding_rate_raw": null,
       "interval_hours": null,
@@ -1229,7 +1857,7 @@
       "score_modifier": 1.0,
       "modifier_reason": "no funding feed",
       "rsi7": null,
-      "price_chg_24h": -3.83161,
+      "price_chg_24h": -0.01744,
       "venue": null,
       "venues_n": null,
       "apr_spread": null,
@@ -1244,40 +1872,138 @@
       "by_venue": {}
     },
     {
-      "symbol": "EURC",
-      "price": 1.079,
-      "funding_rate_8h": -0.000176,
-      "funding_rate_raw": -2.2e-05,
-      "interval_hours": 1.0,
-      "funding_apr": -19.272,
-      "regime": "SHORT_SQUEEZE_RISK",
+      "symbol": "TAO",
+      "price": 179.9,
+      "funding_rate_8h": 7.356e-05,
+      "funding_rate_raw": 3.678e-05,
+      "interval_hours": 4.0,
+      "funding_apr": 8.0548,
+      "regime": "NEUTRAL",
       "score_modifier": 1.0,
-      "modifier_reason": "shorts paying -19% APR, but no 7d RSI to separate a squeeze from a downtrend \u2014 the boost is withheld, not reduced",
-      "rsi7": null,
-      "price_chg_24h": -0.3521,
-      "venue": "coinbase",
-      "venues_n": 1,
-      "apr_spread": null,
-      "interval_basis": "protocol",
+      "modifier_reason": "neutral carry at 8% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 35.07,
+      "price_chg_24h": 14.41246,
+      "venue": "binance",
+      "venues_n": 6,
+      "apr_spread": 801.3182,
+      "interval_basis": "reported",
       "gap_filled": false,
-      "oi_usd": 930568.3,
-      "severity": 0.2114,
-      "apr_trail": null,
+      "oi_usd": 28823112.65,
+      "severity": 0.0,
+      "apr_trail": -8.0592,
       "score_modifier_trail": 1.0,
-      "trail_n": null,
-      "pos_share": null,
+      "trail_n": 1,
+      "pos_share": 0.0,
       "by_venue": {
-        "coinbase": {
-          "funding_apr": -19.272,
+        "binance": {
+          "funding_apr": 8.0548,
+          "interval_hours": 4.0,
+          "funding_rate": 3.678e-05,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 4.0,
+          "funding_rate": 5e-05,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 10.95,
+          "interval_hours": 4.0,
+          "funding_rate": 5e-05,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": -13.7942,
           "interval_hours": 1.0,
-          "funding_rate": -2.2e-05,
+          "funding_rate": -1.574676805230397e-05,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": 10.95,
+          "interval_hours": 1.0,
+          "funding_rate": 1.25e-05,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": 787.524,
+          "interval_hours": 1.0,
+          "funding_rate": 0.000899,
           "interval_basis": "protocol"
         }
       }
     },
     {
-      "symbol": "LIT",
-      "price": 1.98,
+      "symbol": "ALGO",
+      "price": 0.106141,
+      "funding_rate_8h": -0.00020409,
+      "funding_rate_raw": -0.00020409,
+      "interval_hours": 8.0,
+      "funding_apr": -22.3479,
+      "regime": "SHORT_SQUEEZE_RISK",
+      "score_modifier": 1.0449,
+      "modifier_reason": "shorts paying -22% APR with RSI 57.7 \u2014 squeeze asymmetry, severity 0.35, confirmation 0.85",
+      "rsi7": 57.7,
+      "price_chg_24h": 1.29075,
+      "venue": "binance",
+      "venues_n": 7,
+      "apr_spread": 959.1955,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 14663829.17,
+      "severity": 0.3533,
+      "apr_trail": -16.102,
+      "score_modifier_trail": 1.007,
+      "trail_n": 2,
+      "pos_share": 0.0,
+      "by_venue": {
+        "binance": {
+          "funding_apr": -22.3479,
+          "interval_hours": 8.0,
+          "funding_rate": -0.00020409,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": -19.8239,
+          "interval_hours": 8.0,
+          "funding_rate": -0.00018104,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": -9.9864,
+          "interval_hours": 8.0,
+          "funding_rate": -9.12e-05,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": -31.5115,
+          "interval_hours": 1.0,
+          "funding_rate": -3.597205229855984e-05,
+          "interval_basis": "protocol"
+        },
+        "dydx": {
+          "funding_apr": 41.4594,
+          "interval_hours": 1.0,
+          "funding_rate": 4.7328125e-05,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": -11.0117,
+          "interval_hours": 1.0,
+          "funding_rate": -1.25704e-05,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": 927.684,
+          "interval_hours": 1.0,
+          "funding_rate": 0.001059,
+          "interval_basis": "protocol"
+        }
+      }
+    },
+    {
+      "symbol": "VIRTUAL",
+      "price": 0.315768,
       "funding_rate_8h": 0.0001,
       "funding_rate_raw": 5e-05,
       "interval_hours": 4.0,
@@ -1285,24 +2011,198 @@
       "regime": "NEUTRAL",
       "score_modifier": 1.0,
       "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 25.93,
-      "price_chg_24h": -17.35808,
-      "venue": "gateio",
-      "venues_n": 3,
-      "apr_spread": 848.406,
+      "rsi7": 28.32,
+      "price_chg_24h": 16.85396,
+      "venue": "binance",
+      "venues_n": 6,
+      "apr_spread": 86.7919,
       "interval_basis": "reported",
       "gap_filled": false,
-      "oi_usd": 7268123.33,
+      "oi_usd": 5039480.52,
       "severity": 0.0,
-      "apr_trail": -34.1327,
+      "apr_trail": null,
       "score_modifier_trail": 1.0,
-      "trail_n": 7,
-      "pos_share": 0.714,
+      "trail_n": null,
+      "pos_share": null,
       "by_venue": {
-        "gateio": {
+        "binance": {
           "funding_apr": 10.95,
           "interval_hours": 4.0,
           "funding_rate": 5e-05,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": -5.3239,
+          "interval_hours": 4.0,
+          "funding_rate": -2.431e-05,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 9.5046,
+          "interval_hours": 4.0,
+          "funding_rate": 4.34e-05,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": 23.839,
+          "interval_hours": 1.0,
+          "funding_rate": 2.7213450282789345e-05,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": 10.95,
+          "interval_hours": 1.0,
+          "funding_rate": 1.25e-05,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": 81.468,
+          "interval_hours": 1.0,
+          "funding_rate": 9.3e-05,
+          "interval_basis": "protocol"
+        }
+      }
+    },
+    {
+      "symbol": "VVV",
+      "price": 28.26,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 5e-05,
+      "interval_hours": 4.0,
+      "funding_apr": 10.95,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 70.54,
+      "price_chg_24h": 4.37172,
+      "venue": "binance",
+      "venues_n": 5,
+      "apr_spread": 314.7687,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 27217210.31,
+      "severity": 0.0,
+      "apr_trail": 9.1542,
+      "score_modifier_trail": 1.0,
+      "trail_n": 7,
+      "pos_share": 0.857,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 10.95,
+          "interval_hours": 4.0,
+          "funding_rate": 5e-05,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 4.0,
+          "funding_rate": 5e-05,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 7.5993,
+          "interval_hours": 4.0,
+          "funding_rate": 3.47e-05,
+          "interval_basis": "reported"
+        },
+        "hyperliquid": {
+          "funding_apr": 10.95,
+          "interval_hours": 1.0,
+          "funding_rate": 1.25e-05,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": 322.368,
+          "interval_hours": 1.0,
+          "funding_rate": 0.000368,
+          "interval_basis": "protocol"
+        }
+      }
+    },
+    {
+      "symbol": "JST",
+      "price": 0.161666,
+      "funding_rate_8h": 7.076e-05,
+      "funding_rate_raw": 3.538e-05,
+      "interval_hours": 4.0,
+      "funding_apr": 7.7482,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 8% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 64.36,
+      "price_chg_24h": 0.04842,
+      "venue": "binance",
+      "venues_n": 3,
+      "apr_spread": 50.151,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 1305136.41,
+      "severity": 0.0,
+      "apr_trail": -9.9864,
+      "score_modifier_trail": 1.0,
+      "trail_n": 6,
+      "pos_share": 0.5,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 7.7482,
+          "interval_hours": 4.0,
+          "funding_rate": 3.538e-05,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": -39.201,
+          "interval_hours": 4.0,
+          "funding_rate": -0.000179,
+          "interval_basis": "reported"
+        }
+      }
+    },
+    {
+      "symbol": "LIT",
+      "price": 2.56,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 5e-05,
+      "interval_hours": 4.0,
+      "funding_apr": 10.95,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 45.48,
+      "price_chg_24h": 3.62334,
+      "venue": "binance",
+      "venues_n": 5,
+      "apr_spread": 864.7215,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 18314990.13,
+      "severity": 0.0,
+      "apr_trail": -18.7714,
+      "score_modifier_trail": 1.001,
+      "trail_n": 7,
+      "pos_share": 0.857,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 10.95,
+          "interval_hours": 4.0,
+          "funding_rate": 5e-05,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 4.0,
+          "funding_rate": 5e-05,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": -5.3655,
+          "interval_hours": 4.0,
+          "funding_rate": -2.45e-05,
           "interval_basis": "reported"
         },
         "hyperliquid": {
@@ -1320,715 +2220,41 @@
       }
     },
     {
-      "symbol": "INJ",
-      "price": 4.54,
-      "funding_rate_8h": -0.0005394,
-      "funding_rate_raw": -0.0005394,
-      "interval_hours": 8.0,
-      "funding_apr": -59.0643,
-      "regime": "SHORT_SQUEEZE_RISK",
-      "score_modifier": 1.0,
-      "modifier_reason": "shorts paying -59% APR but RSI 20.0 is at or below 45 \u2014 downtrend, not squeeze",
-      "rsi7": 20.01,
-      "price_chg_24h": -26.51267,
-      "venue": "gateio",
-      "venues_n": 6,
-      "apr_spread": 1240.1668,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 10162489.46,
-      "severity": 0.9764,
-      "apr_trail": 2.1759,
-      "score_modifier_trail": 1.0,
-      "trail_n": 7,
-      "pos_share": 0.714,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": -59.0643,
-          "interval_hours": 8.0,
-          "funding_rate": -0.0005394,
-          "interval_basis": "reported"
-        },
-        "kraken": {
-          "funding_apr": -125.8948,
-          "interval_hours": 1.0,
-          "funding_rate": -0.0001437154953061614,
-          "interval_basis": "protocol"
-        },
-        "dydx": {
-          "funding_apr": 0.0,
-          "interval_hours": 1.0,
-          "funding_rate": 0.0,
-          "interval_basis": "protocol"
-        },
-        "hyperliquid": {
-          "funding_apr": -96.6934,
-          "interval_hours": 1.0,
-          "funding_rate": -0.0001103806,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": 1114.272,
-          "interval_hours": 1.0,
-          "funding_rate": 0.001272,
-          "interval_basis": "protocol"
-        },
-        "xoomar": {
-          "funding_apr": -100.1246,
-          "interval_hours": 8.0,
-          "funding_rate": -0.00091438,
-          "interval_basis": "assumed"
-        }
-      }
-    },
-    {
-      "symbol": "SUI",
-      "price": 0.532048,
-      "funding_rate_8h": -2.65e-05,
-      "funding_rate_raw": -2.65e-05,
-      "interval_hours": 8.0,
-      "funding_apr": -2.9018,
-      "regime": "MILD_INVERSION",
-      "score_modifier": 1.0,
-      "modifier_reason": "mild inversion carry at -3% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 9.37,
-      "price_chg_24h": -13.9364,
-      "venue": "gateio",
-      "venues_n": 6,
-      "apr_spread": 1063.2734,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 25547937.58,
-      "severity": 0.0,
-      "apr_trail": -12.6472,
-      "score_modifier_trail": 1.0,
-      "trail_n": 2,
-      "pos_share": 0.0,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": -2.9018,
-          "interval_hours": 8.0,
-          "funding_rate": -2.65e-05,
-          "interval_basis": "reported"
-        },
-        "kraken": {
-          "funding_apr": -46.2374,
-          "interval_hours": 1.0,
-          "funding_rate": -5.2782388608156624e-05,
-          "interval_basis": "protocol"
-        },
-        "dydx": {
-          "funding_apr": 0.0,
-          "interval_hours": 1.0,
-          "funding_rate": 0.0,
-          "interval_basis": "protocol"
-        },
-        "hyperliquid": {
-          "funding_apr": -35.587,
-          "interval_hours": 1.0,
-          "funding_rate": -4.06244e-05,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": 1017.036,
-          "interval_hours": 1.0,
-          "funding_rate": 0.001161,
-          "interval_basis": "protocol"
-        },
-        "xoomar": {
-          "funding_apr": -11.4154,
-          "interval_hours": 8.0,
-          "funding_rate": -0.00010425,
-          "interval_basis": "assumed"
-        }
-      }
-    },
-    {
-      "symbol": "ARB",
-      "price": 0.09435,
-      "funding_rate_8h": -0.0001561,
-      "funding_rate_raw": -0.0001561,
-      "interval_hours": 8.0,
-      "funding_apr": -17.093,
-      "regime": "SHORT_SQUEEZE_RISK",
-      "score_modifier": 1.0,
-      "modifier_reason": "shorts paying -17% APR but RSI 16.3 is at or below 45 \u2014 downtrend, not squeeze",
-      "rsi7": 16.33,
-      "price_chg_24h": -21.62022,
-      "venue": "gateio",
-      "venues_n": 6,
-      "apr_spread": 308.2961,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 6618897.51,
-      "severity": 0.1048,
-      "apr_trail": 3.7668,
-      "score_modifier_trail": 1.0,
-      "trail_n": 3,
-      "pos_share": 0.667,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": -17.093,
-          "interval_hours": 8.0,
-          "funding_rate": -0.0001561,
-          "interval_basis": "reported"
-        },
-        "kraken": {
-          "funding_apr": -4.1316,
-          "interval_hours": 1.0,
-          "funding_rate": -4.7164879624695805e-06,
-          "interval_basis": "protocol"
-        },
-        "dydx": {
-          "funding_apr": 0.0,
-          "interval_hours": 1.0,
-          "funding_rate": 0.0,
-          "interval_basis": "protocol"
-        },
-        "hyperliquid": {
-          "funding_apr": 1.6961,
-          "interval_hours": 1.0,
-          "funding_rate": 1.9362e-06,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": -306.6,
-          "interval_hours": 1.0,
-          "funding_rate": -0.00035,
-          "interval_basis": "protocol"
-        },
-        "xoomar": {
-          "funding_apr": -1.6994,
-          "interval_hours": 8.0,
-          "funding_rate": -1.552e-05,
-          "interval_basis": "assumed"
-        }
-      }
-    },
-    {
-      "symbol": "RITUAL",
-      "price": 0.055889,
-      "funding_rate_8h": -0.0009256,
-      "funding_rate_raw": -0.0001157,
-      "interval_hours": 1.0,
-      "funding_apr": -101.3532,
-      "regime": "SHORT_SQUEEZE_RISK",
-      "score_modifier": 1.0,
-      "modifier_reason": "shorts paying -101% APR, but no 7d RSI to separate a squeeze from a downtrend \u2014 the boost is withheld, not reduced",
-      "rsi7": null,
-      "price_chg_24h": -49.01758,
-      "venue": "gateio",
-      "venues_n": 1,
-      "apr_spread": null,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 52192.73,
-      "severity": 0.9997,
-      "apr_trail": -1577.5884,
-      "score_modifier_trail": 1.0,
-      "trail_n": 1,
-      "pos_share": 0.0,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": -101.3532,
-          "interval_hours": 1.0,
-          "funding_rate": -0.0001157,
-          "interval_basis": "reported"
-        }
-      }
-    },
-    {
-      "symbol": "SPCXB",
-      "price": 130.76,
-      "funding_rate_8h": null,
-      "funding_rate_raw": null,
-      "interval_hours": null,
-      "funding_apr": null,
-      "regime": null,
-      "score_modifier": 1.0,
-      "modifier_reason": "no funding feed",
-      "rsi7": 36.01,
-      "price_chg_24h": -0.31212,
-      "venue": null,
-      "venues_n": null,
-      "apr_spread": null,
-      "interval_basis": null,
-      "gap_filled": false,
-      "oi_usd": null,
-      "severity": 0.0,
-      "apr_trail": null,
-      "score_modifier_trail": 1.0,
-      "trail_n": null,
-      "pos_share": null,
-      "by_venue": {}
-    },
-    {
-      "symbol": "LTC",
-      "price": 31.82,
-      "funding_rate_8h": -2.29e-05,
-      "funding_rate_raw": -2.29e-05,
-      "interval_hours": 8.0,
-      "funding_apr": -2.5076,
-      "regime": "MILD_INVERSION",
-      "score_modifier": 1.0,
-      "modifier_reason": "mild inversion carry at -3% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 3.79,
-      "price_chg_24h": -17.61307,
-      "venue": "gateio",
-      "venues_n": 6,
-      "apr_spread": 105.4184,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 20763150.44,
-      "severity": 0.0,
-      "apr_trail": 2.0257,
-      "score_modifier_trail": 1.0,
-      "trail_n": 2,
-      "pos_share": 0.5,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": -2.5076,
-          "interval_hours": 8.0,
-          "funding_rate": -2.29e-05,
-          "interval_basis": "reported"
-        },
-        "kraken": {
-          "funding_apr": -22.1984,
-          "interval_hours": 1.0,
-          "funding_rate": -2.5340689697936283e-05,
-          "interval_basis": "protocol"
-        },
-        "dydx": {
-          "funding_apr": 0.0,
-          "interval_hours": 1.0,
-          "funding_rate": 0.0,
-          "interval_basis": "protocol"
-        },
-        "hyperliquid": {
-          "funding_apr": 1.4643,
-          "interval_hours": 1.0,
-          "funding_rate": 1.6716e-06,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": 83.22,
-          "interval_hours": 1.0,
-          "funding_rate": 9.5e-05,
-          "interval_basis": "protocol"
-        },
-        "xoomar": {
-          "funding_apr": 4.9538,
-          "interval_hours": 8.0,
-          "funding_rate": 4.524e-05,
-          "interval_basis": "assumed"
-        }
-      }
-    },
-    {
-      "symbol": "SOXLB",
-      "price": 37.18,
-      "funding_rate_8h": null,
-      "funding_rate_raw": null,
-      "interval_hours": null,
-      "funding_apr": null,
-      "regime": null,
-      "score_modifier": 1.0,
-      "modifier_reason": "no funding feed",
-      "rsi7": null,
-      "price_chg_24h": -1.35081,
-      "venue": null,
-      "venues_n": null,
-      "apr_spread": null,
-      "interval_basis": null,
-      "gap_filled": false,
-      "oi_usd": null,
-      "severity": 0.0,
-      "apr_trail": null,
-      "score_modifier_trail": 1.0,
-      "trail_n": null,
-      "pos_share": null,
-      "by_venue": {}
-    },
-    {
-      "symbol": "AVAX",
-      "price": 5.18,
-      "funding_rate_8h": -8.72e-05,
-      "funding_rate_raw": -8.72e-05,
-      "interval_hours": 8.0,
-      "funding_apr": -9.5484,
-      "regime": "MILD_INVERSION",
-      "score_modifier": 1.0,
-      "modifier_reason": "mild inversion carry at -10% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 8.85,
-      "price_chg_24h": -13.52055,
-      "venue": "gateio",
-      "venues_n": 6,
-      "apr_spread": 75.983,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 12805785.78,
-      "severity": 0.0,
-      "apr_trail": -11.3716,
-      "score_modifier_trail": 1.0,
-      "trail_n": 2,
-      "pos_share": 0.0,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": -9.5484,
-          "interval_hours": 8.0,
-          "funding_rate": -8.72e-05,
-          "interval_basis": "reported"
-        },
-        "kraken": {
-          "funding_apr": -23.423,
-          "interval_hours": 1.0,
-          "funding_rate": -2.673859824139871e-05,
-          "interval_basis": "protocol"
-        },
-        "dydx": {
-          "funding_apr": 0.0,
-          "interval_hours": 1.0,
-          "funding_rate": 0.0,
-          "interval_basis": "protocol"
-        },
-        "hyperliquid": {
-          "funding_apr": -5.7933,
-          "interval_hours": 1.0,
-          "funding_rate": -6.6134e-06,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": 52.56,
-          "interval_hours": 1.0,
-          "funding_rate": 6e-05,
-          "interval_basis": "protocol"
-        },
-        "xoomar": {
-          "funding_apr": 0.8793,
-          "interval_hours": 8.0,
-          "funding_rate": 8.03e-06,
-          "interval_basis": "assumed"
-        }
-      }
-    },
-    {
-      "symbol": "HTX",
-      "price": 1.25e-06,
-      "funding_rate_8h": null,
-      "funding_rate_raw": null,
-      "interval_hours": null,
-      "funding_apr": null,
-      "regime": null,
-      "score_modifier": 1.0,
-      "modifier_reason": "no funding feed",
-      "rsi7": 6.26,
-      "price_chg_24h": -7.41077,
-      "venue": null,
-      "venues_n": null,
-      "apr_spread": null,
-      "interval_basis": null,
-      "gap_filled": false,
-      "oi_usd": null,
-      "severity": 0.0,
-      "apr_trail": null,
-      "score_modifier_trail": 1.0,
-      "trail_n": null,
-      "pos_share": null,
-      "by_venue": {}
-    },
-    {
-      "symbol": "TAO",
-      "price": 139.48,
-      "funding_rate_8h": -7.36e-05,
-      "funding_rate_raw": -3.68e-05,
-      "interval_hours": 4.0,
-      "funding_apr": -8.0592,
-      "regime": "MILD_INVERSION",
-      "score_modifier": 1.0,
-      "modifier_reason": "mild inversion carry at -8% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 24.11,
-      "price_chg_24h": -15.21315,
-      "venue": "gateio",
-      "venues_n": 5,
-      "apr_spread": 850.2042,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 5676726.51,
-      "severity": 0.0,
-      "apr_trail": null,
-      "score_modifier_trail": 1.0,
-      "trail_n": null,
-      "pos_share": null,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": -8.0592,
-          "interval_hours": 4.0,
-          "funding_rate": -3.68e-05,
-          "interval_basis": "reported"
-        },
-        "kraken": {
-          "funding_apr": -62.6802,
-          "interval_hours": 1.0,
-          "funding_rate": -7.15526937950931e-05,
-          "interval_basis": "protocol"
-        },
-        "dydx": {
-          "funding_apr": -2.9752,
-          "interval_hours": 1.0,
-          "funding_rate": -3.39634146341463e-06,
-          "interval_basis": "protocol"
-        },
-        "hyperliquid": {
-          "funding_apr": -18.5668,
-          "interval_hours": 1.0,
-          "funding_rate": -2.1195e-05,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": 787.524,
-          "interval_hours": 1.0,
-          "funding_rate": 0.000899,
-          "interval_basis": "protocol"
-        }
-      }
-    },
-    {
-      "symbol": "VVV",
-      "price": 22.85,
-      "funding_rate_8h": 0.0002202,
-      "funding_rate_raw": 0.0001101,
-      "interval_hours": 4.0,
-      "funding_apr": 24.1119,
-      "regime": "ELEVATED",
-      "score_modifier": 0.9771,
-      "modifier_reason": "longs paying 24% APR, on a +3.1% 24h move \u2014 severity 0.23, confirmation 0.65",
-      "rsi7": 54.22,
-      "price_chg_24h": 3.0855,
-      "venue": "gateio",
-      "venues_n": 3,
-      "apr_spread": 298.2561,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 15580608.94,
-      "severity": -0.2332,
-      "apr_trail": 0.9855,
-      "score_modifier_trail": 1.0,
-      "trail_n": 7,
-      "pos_share": 0.714,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": 24.1119,
-          "interval_hours": 4.0,
-          "funding_rate": 0.0001101,
-          "interval_basis": "reported"
-        },
-        "hyperliquid": {
-          "funding_apr": 114.4293,
-          "interval_hours": 1.0,
-          "funding_rate": 0.000130627,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": 322.368,
-          "interval_hours": 1.0,
-          "funding_rate": 0.000368,
-          "interval_basis": "protocol"
-        }
-      }
-    },
-    {
-      "symbol": "CAKE",
-      "price": 1.22,
-      "funding_rate_8h": 0.0001,
-      "funding_rate_raw": 5e-05,
-      "interval_hours": 4.0,
-      "funding_apr": 10.95,
-      "regime": "NEUTRAL",
-      "score_modifier": 1.0,
-      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 16.7,
-      "price_chg_24h": -12.6887,
-      "venue": "gateio",
-      "venues_n": 3,
-      "apr_spread": 8.999,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 123282.48,
-      "severity": 0.0,
-      "apr_trail": null,
-      "score_modifier_trail": 1.0,
-      "trail_n": null,
-      "pos_share": null,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": 10.95,
-          "interval_hours": 4.0,
-          "funding_rate": 5e-05,
-          "interval_basis": "reported"
-        },
-        "kraken": {
-          "funding_apr": 19.949,
-          "interval_hours": 1.0,
-          "funding_rate": 2.2772881678195396e-05,
-          "interval_basis": "protocol"
-        },
-        "hyperliquid": {
-          "funding_apr": 10.95,
-          "interval_hours": 1.0,
-          "funding_rate": 1.25e-05,
-          "interval_basis": "protocol"
-        }
-      }
-    },
-    {
-      "symbol": "WLD",
-      "price": 0.181426,
-      "funding_rate_8h": -0.000541,
-      "funding_rate_raw": -0.000541,
-      "interval_hours": 8.0,
-      "funding_apr": -59.2395,
-      "regime": "SHORT_SQUEEZE_RISK",
-      "score_modifier": 1.0,
-      "modifier_reason": "shorts paying -59% APR but RSI 11.8 is at or below 45 \u2014 downtrend, not squeeze",
-      "rsi7": 11.81,
-      "price_chg_24h": -18.17726,
-      "venue": "gateio",
-      "venues_n": 5,
-      "apr_spread": 508.08,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 9917360.12,
-      "severity": 0.9768,
-      "apr_trail": -26.2252,
-      "score_modifier_trail": 1.0,
-      "trail_n": 1,
-      "pos_share": 0.0,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": -59.2395,
-          "interval_hours": 8.0,
-          "funding_rate": -0.000541,
-          "interval_basis": "reported"
-        },
-        "kraken": {
-          "funding_apr": -138.9203,
-          "interval_hours": 1.0,
-          "funding_rate": -0.000158584824813258,
-          "interval_basis": "protocol"
-        },
-        "dydx": {
-          "funding_apr": 0.0,
-          "interval_hours": 1.0,
-          "funding_rate": 0.0,
-          "interval_basis": "protocol"
-        },
-        "hyperliquid": {
-          "funding_apr": -69.1196,
-          "interval_hours": 1.0,
-          "funding_rate": -7.89036e-05,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": -508.08,
-          "interval_hours": 1.0,
-          "funding_rate": -0.00058,
-          "interval_basis": "protocol"
-        }
-      }
-    },
-    {
-      "symbol": "FRXUSD",
-      "price": 0.999244,
-      "funding_rate_8h": null,
-      "funding_rate_raw": null,
-      "interval_hours": null,
-      "funding_apr": null,
-      "regime": null,
-      "score_modifier": 1.0,
-      "modifier_reason": "no funding feed",
-      "rsi7": null,
-      "price_chg_24h": -0.01194,
-      "venue": null,
-      "venues_n": null,
-      "apr_spread": null,
-      "interval_basis": null,
-      "gap_filled": false,
-      "oi_usd": null,
-      "severity": 0.0,
-      "apr_trail": null,
-      "score_modifier_trail": 1.0,
-      "trail_n": null,
-      "pos_share": null,
-      "by_venue": {}
-    },
-    {
-      "symbol": "PEPE",
-      "price": 2.79e-06,
-      "funding_rate_8h": -0.0003607,
-      "funding_rate_raw": -0.0003607,
-      "interval_hours": 8.0,
-      "funding_apr": -39.4966,
-      "regime": "SHORT_SQUEEZE_RISK",
-      "score_modifier": 1.0,
-      "modifier_reason": "shorts paying -39% APR but RSI 12.2 is at or below 45 \u2014 downtrend, not squeeze",
-      "rsi7": 12.2,
-      "price_chg_24h": -12.6945,
-      "venue": "gateio",
-      "venues_n": 3,
-      "apr_spread": 39.4966,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 27273560.7,
-      "severity": 0.8428,
-      "apr_trail": -4.6412,
-      "score_modifier_trail": 1.0,
-      "trail_n": 7,
-      "pos_share": 0.429,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": -39.4966,
-          "interval_hours": 8.0,
-          "funding_rate": -0.0003607,
-          "interval_basis": "reported"
-        },
-        "dydx": {
-          "funding_apr": 0.0,
-          "interval_hours": 1.0,
-          "funding_rate": 0.0,
-          "interval_basis": "protocol"
-        },
-        "xoomar": {
-          "funding_apr": -98.746,
-          "interval_hours": 8.0,
-          "funding_rate": -0.00090179,
-          "interval_basis": "assumed"
-        }
-      }
-    },
-    {
       "symbol": "AERO",
-      "price": 0.289578,
-      "funding_rate_8h": 0.0001,
-      "funding_rate_raw": 5e-05,
+      "price": 0.396242,
+      "funding_rate_8h": -0.00011738,
+      "funding_rate_raw": -5.869e-05,
       "interval_hours": 4.0,
-      "funding_apr": 10.95,
-      "regime": "NEUTRAL",
+      "funding_apr": -12.8531,
+      "regime": "MILD_INVERSION",
       "score_modifier": 1.0,
-      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 14.72,
-      "price_chg_24h": -18.03378,
-      "venue": "gateio",
-      "venues_n": 3,
-      "apr_spread": 711.8799,
+      "modifier_reason": "mild inversion carry at -13% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 27.21,
+      "price_chg_24h": 10.77327,
+      "venue": "binance",
+      "venues_n": 5,
+      "apr_spread": 732.6684,
       "interval_basis": "reported",
       "gap_filled": false,
-      "oi_usd": 1708871.52,
+      "oi_usd": 9937066.86,
       "severity": 0.0,
-      "apr_trail": null,
+      "apr_trail": 10.95,
       "score_modifier_trail": 1.0,
-      "trail_n": null,
-      "pos_share": null,
+      "trail_n": 1,
+      "pos_share": 1.0,
       "by_venue": {
+        "binance": {
+          "funding_apr": -12.8531,
+          "interval_hours": 4.0,
+          "funding_rate": -5.869e-05,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": -7.4372,
+          "interval_hours": 4.0,
+          "funding_rate": -3.396e-05,
+          "interval_basis": "reported"
+        },
         "gateio": {
           "funding_apr": 10.95,
           "interval_hours": 4.0,
@@ -2036,9 +2262,9 @@
           "interval_basis": "reported"
         },
         "hyperliquid": {
-          "funding_apr": -31.2279,
+          "funding_apr": -52.0164,
           "interval_hours": 1.0,
-          "funding_rate": -3.56483e-05,
+          "funding_rate": -5.93794e-05,
           "interval_basis": "protocol"
         },
         "coinbase": {
@@ -2050,158 +2276,8 @@
       }
     },
     {
-      "symbol": "XLM",
-      "price": 0.105769,
-      "funding_rate_8h": -9.95e-05,
-      "funding_rate_raw": -9.95e-05,
-      "interval_hours": 8.0,
-      "funding_apr": -10.8953,
-      "regime": "MILD_INVERSION",
-      "score_modifier": 1.0,
-      "modifier_reason": "mild inversion carry at -11% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 9.19,
-      "price_chg_24h": -4.93651,
-      "venue": "gateio",
-      "venues_n": 5,
-      "apr_spread": 220.9536,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 12421838.63,
-      "severity": 0.0,
-      "apr_trail": -7.0581,
-      "score_modifier_trail": 1.0,
-      "trail_n": 7,
-      "pos_share": 0.143,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": -10.8953,
-          "interval_hours": 8.0,
-          "funding_rate": -9.95e-05,
-          "interval_basis": "reported"
-        },
-        "kraken": {
-          "funding_apr": -32.6015,
-          "interval_hours": 1.0,
-          "funding_rate": -3.721635947474778e-05,
-          "interval_basis": "protocol"
-        },
-        "dydx": {
-          "funding_apr": 0.0,
-          "interval_hours": 1.0,
-          "funding_rate": 0.0,
-          "interval_basis": "protocol"
-        },
-        "hyperliquid": {
-          "funding_apr": -45.7536,
-          "interval_hours": 1.0,
-          "funding_rate": -5.22301e-05,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": 175.2,
-          "interval_hours": 1.0,
-          "funding_rate": 0.0002,
-          "interval_basis": "protocol"
-        }
-      }
-    },
-    {
-      "symbol": "DOT",
-      "price": 0.481165,
-      "funding_rate_8h": -0.0002122,
-      "funding_rate_raw": -0.0002122,
-      "interval_hours": 8.0,
-      "funding_apr": -23.2359,
-      "regime": "SHORT_SQUEEZE_RISK",
-      "score_modifier": 1.0,
-      "modifier_reason": "shorts paying -23% APR but RSI 33.2 is at or below 45 \u2014 downtrend, not squeeze",
-      "rsi7": 33.21,
-      "price_chg_24h": -17.98018,
-      "venue": "gateio",
-      "venues_n": 6,
-      "apr_spread": 474.3759,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 7176237.12,
-      "severity": 0.3917,
-      "apr_trail": null,
-      "score_modifier_trail": 1.0,
-      "trail_n": null,
-      "pos_share": null,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": -23.2359,
-          "interval_hours": 8.0,
-          "funding_rate": -0.0002122,
-          "interval_basis": "reported"
-        },
-        "kraken": {
-          "funding_apr": -10.2711,
-          "interval_hours": 1.0,
-          "funding_rate": -1.1724986295324924e-05,
-          "interval_basis": "protocol"
-        },
-        "dydx": {
-          "funding_apr": 0.0,
-          "interval_hours": 1.0,
-          "funding_rate": 0.0,
-          "interval_basis": "protocol"
-        },
-        "hyperliquid": {
-          "funding_apr": -15.5198,
-          "interval_hours": 1.0,
-          "funding_rate": -1.77167e-05,
-          "interval_basis": "protocol"
-        },
-        "coinbase": {
-          "funding_apr": 451.14,
-          "interval_hours": 1.0,
-          "funding_rate": 0.000515,
-          "interval_basis": "protocol"
-        },
-        "xoomar": {
-          "funding_apr": -17.5715,
-          "interval_hours": 8.0,
-          "funding_rate": -0.00016047,
-          "interval_basis": "assumed"
-        }
-      }
-    },
-    {
-      "symbol": "JST",
-      "price": 0.137053,
-      "funding_rate_8h": 0.0002506,
-      "funding_rate_raw": 0.0001253,
-      "interval_hours": 4.0,
-      "funding_apr": 27.4407,
-      "regime": "ELEVATED",
-      "score_modifier": 0.978,
-      "modifier_reason": "longs paying 27% APR, price not extended (-7.9% 24h) \u2014 severity 0.29, confirmation 0.50",
-      "rsi7": 39.09,
-      "price_chg_24h": -7.913,
-      "venue": "gateio",
-      "venues_n": 1,
-      "apr_spread": null,
-      "interval_basis": "reported",
-      "gap_filled": false,
-      "oi_usd": 187977.65,
-      "severity": -0.294,
-      "apr_trail": -27.3714,
-      "score_modifier_trail": 1.0,
-      "trail_n": 6,
-      "pos_share": 0.333,
-      "by_venue": {
-        "gateio": {
-          "funding_apr": 27.4407,
-          "interval_hours": 4.0,
-          "funding_rate": 0.0001253,
-          "interval_basis": "reported"
-        }
-      }
-    },
-    {
-      "symbol": "RAY",
-      "price": 1.011,
+      "symbol": "ICNT",
+      "price": 0.51952,
       "funding_rate_8h": 0.0001,
       "funding_rate_raw": 5e-05,
       "interval_hours": 4.0,
@@ -2209,94 +2285,335 @@
       "regime": "NEUTRAL",
       "score_modifier": 1.0,
       "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": 10.06,
-      "price_chg_24h": -17.53998,
-      "venue": "gateio",
-      "venues_n": 2,
-      "apr_spread": 190.208,
+      "rsi7": null,
+      "price_chg_24h": -4.68082,
+      "venue": "binance",
+      "venues_n": 3,
+      "apr_spread": 0.0,
       "interval_basis": "reported",
       "gap_filled": false,
-      "oi_usd": 67012.53,
+      "oi_usd": 9265400.16,
       "severity": 0.0,
-      "apr_trail": 7.884,
+      "apr_trail": null,
       "score_modifier_trail": 1.0,
-      "trail_n": 1,
-      "pos_share": 1.0,
+      "trail_n": null,
+      "pos_share": null,
       "by_venue": {
-        "gateio": {
+        "binance": {
           "funding_apr": 10.95,
           "interval_hours": 4.0,
           "funding_rate": 5e-05,
           "interval_basis": "reported"
         },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 4.0,
+          "funding_rate": 5e-05,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        }
+      }
+    },
+    {
+      "symbol": "SUI",
+      "price": 0.615505,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 0.0001,
+      "interval_hours": 8.0,
+      "funding_apr": 10.95,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 25.57,
+      "price_chg_24h": 9.66402,
+      "venue": "binance",
+      "venues_n": 7,
+      "apr_spread": 1015.6985,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 43104249.86,
+      "severity": 0.0,
+      "apr_trail": -7.9114,
+      "score_modifier_trail": 1.0,
+      "trail_n": 2,
+      "pos_share": 0.0,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
         "kraken": {
-          "funding_apr": -179.258,
+          "funding_apr": 1.3375,
           "interval_hours": 1.0,
-          "funding_rate": -0.00020463240840877715,
+          "funding_rate": 1.5268223694226382e-06,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": 10.95,
+          "interval_hours": 1.0,
+          "funding_rate": 1.25e-05,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": 1017.036,
+          "interval_hours": 1.0,
+          "funding_rate": 0.001161,
+          "interval_basis": "protocol"
+        },
+        "xoomar": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "assumed"
+        }
+      }
+    },
+    {
+      "symbol": "QNT",
+      "price": 123.33,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 0.0001,
+      "interval_hours": 8.0,
+      "funding_apr": 10.95,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 8.79,
+      "price_chg_24h": 5.17641,
+      "venue": "binance",
+      "venues_n": 4,
+      "apr_spread": 6.3793,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 7796708.23,
+      "severity": 0.0,
+      "apr_trail": -11.3989,
+      "score_modifier_trail": 1.0,
+      "trail_n": 5,
+      "pos_share": 0.2,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": 4.5707,
+          "interval_hours": 1.0,
+          "funding_rate": 5.217644236358699e-06,
           "interval_basis": "protocol"
         }
       }
     },
     {
-      "symbol": "ONYC",
-      "price": 1.17,
-      "funding_rate_8h": null,
-      "funding_rate_raw": null,
-      "interval_hours": null,
-      "funding_apr": null,
-      "regime": null,
-      "score_modifier": 1.0,
-      "modifier_reason": "no funding feed",
-      "rsi7": null,
-      "price_chg_24h": 0.01644,
-      "venue": null,
-      "venues_n": null,
-      "apr_spread": null,
-      "interval_basis": null,
-      "gap_filled": false,
-      "oi_usd": null,
-      "severity": 0.0,
-      "apr_trail": null,
-      "score_modifier_trail": 1.0,
-      "trail_n": null,
-      "pos_share": null,
-      "by_venue": {}
-    },
-    {
-      "symbol": "O",
-      "price": 0.956685,
-      "funding_rate_8h": -9.54e-05,
-      "funding_rate_raw": -4.77e-05,
+      "symbol": "TRUMP",
+      "price": 0.789482,
+      "funding_rate_8h": -1.832e-05,
+      "funding_rate_raw": -9.16e-06,
       "interval_hours": 4.0,
-      "funding_apr": -10.4463,
+      "funding_apr": -2.006,
       "regime": "MILD_INVERSION",
       "score_modifier": 1.0,
-      "modifier_reason": "mild inversion carry at -10% APR \u2014 inside the band that earns no adjustment",
-      "rsi7": null,
-      "price_chg_24h": 46.46814,
-      "venue": "gateio",
-      "venues_n": 1,
-      "apr_spread": null,
+      "modifier_reason": "mild inversion carry at -2% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 31.58,
+      "price_chg_24h": 4.7924,
+      "venue": "binance",
+      "venues_n": 6,
+      "apr_spread": 1146.5526,
       "interval_basis": "reported",
       "gap_filled": false,
-      "oi_usd": 2265797.16,
+      "oi_usd": 17051167.19,
       "severity": 0.0,
       "apr_trail": null,
       "score_modifier_trail": 1.0,
       "trail_n": null,
       "pos_share": null,
       "by_venue": {
-        "gateio": {
-          "funding_apr": -10.4463,
+        "binance": {
+          "funding_apr": -2.006,
           "interval_hours": 4.0,
-          "funding_rate": -4.77e-05,
+          "funding_rate": -9.16e-06,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 4.0,
+          "funding_rate": 5e-05,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": -48.0486,
+          "interval_hours": 4.0,
+          "funding_rate": -0.0002194,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": -5.0519,
+          "interval_hours": 1.0,
+          "funding_rate": -5.767044671044323e-06,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": -25.54,
+          "interval_hours": 1.0,
+          "funding_rate": -2.91552e-05,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": 1098.504,
+          "interval_hours": 1.0,
+          "funding_rate": 0.001254,
+          "interval_basis": "protocol"
+        }
+      }
+    },
+    {
+      "symbol": "FIL",
+      "price": 0.465491,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 0.0001,
+      "interval_hours": 8.0,
+      "funding_apr": 10.95,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 18.72,
+      "price_chg_24h": 10.17261,
+      "venue": "binance",
+      "venues_n": 7,
+      "apr_spread": 655.7444,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 7411735.03,
+      "severity": 0.0,
+      "apr_trail": null,
+      "score_modifier_trail": 1.0,
+      "trail_n": null,
+      "pos_share": null,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 6.5043,
+          "interval_hours": 8.0,
+          "funding_rate": 5.94e-05,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": -3.1244,
+          "interval_hours": 1.0,
+          "funding_rate": -3.566696021251476e-06,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": 10.95,
+          "interval_hours": 1.0,
+          "funding_rate": 1.25e-05,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": 652.62,
+          "interval_hours": 1.0,
+          "funding_rate": 0.000745,
+          "interval_basis": "protocol"
+        },
+        "xoomar": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
+          "interval_basis": "assumed"
+        }
+      }
+    },
+    {
+      "symbol": "CAP",
+      "price": 0.091532,
+      "funding_rate_8h": 0.0009392,
+      "funding_rate_raw": 0.0004696,
+      "interval_hours": 4.0,
+      "funding_apr": 102.8424,
+      "regime": "OVERHEATED_LONG",
+      "score_modifier": 0.9291,
+      "modifier_reason": "longs paying 103% APR, price not extended (-5.8% 24h) \u2014 severity 0.94, confirmation 0.50",
+      "rsi7": 44.63,
+      "price_chg_24h": -5.81525,
+      "venue": "binance",
+      "venues_n": 3,
+      "apr_spread": 91.8924,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 8143699.4,
+      "severity": -0.9449,
+      "apr_trail": null,
+      "score_modifier_trail": 1.0,
+      "trail_n": null,
+      "pos_share": null,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 102.8424,
+          "interval_hours": 4.0,
+          "funding_rate": 0.0004696,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 4.0,
+          "funding_rate": 5e-05,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 10.95,
+          "interval_hours": 4.0,
+          "funding_rate": 5e-05,
           "interval_basis": "reported"
         }
       }
     },
     {
-      "symbol": "CRCLB",
-      "price": 40.82,
+      "symbol": "AUSD",
+      "price": 0.999042,
       "funding_rate_8h": null,
       "funding_rate_raw": null,
       "interval_hours": null,
@@ -2305,7 +2622,7 @@
       "score_modifier": 1.0,
       "modifier_reason": "no funding feed",
       "rsi7": null,
-      "price_chg_24h": -7.17017,
+      "price_chg_24h": 0.03041,
       "venue": null,
       "venues_n": null,
       "apr_spread": null,
@@ -2320,40 +2637,146 @@
       "by_venue": {}
     },
     {
-      "symbol": "BTW",
-      "price": 3.04,
-      "funding_rate_8h": -0.0001582,
-      "funding_rate_raw": -7.91e-05,
+      "symbol": "MORPHO",
+      "price": 1.68,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 5e-05,
       "interval_hours": 4.0,
-      "funding_apr": -17.3229,
-      "regime": "SHORT_SQUEEZE_RISK",
-      "score_modifier": 1.0174,
-      "modifier_reason": "shorts paying -17% APR with RSI 87.7 \u2014 squeeze asymmetry, severity 0.12, confirmation 1.00",
-      "rsi7": 87.69,
-      "price_chg_24h": 18.99225,
-      "venue": "gateio",
-      "venues_n": 1,
-      "apr_spread": null,
+      "funding_apr": 10.95,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 18.77,
+      "price_chg_24h": 14.58913,
+      "venue": "binance",
+      "venues_n": 6,
+      "apr_spread": 1066.6614,
       "interval_basis": "reported",
       "gap_filled": false,
-      "oi_usd": 51835225.99,
-      "severity": 0.1162,
-      "apr_trail": -12.9429,
+      "oi_usd": 5336276.2,
+      "severity": 0.0,
+      "apr_trail": null,
       "score_modifier_trail": 1.0,
-      "trail_n": 7,
-      "pos_share": 0.429,
+      "trail_n": null,
+      "pos_share": null,
       "by_venue": {
-        "gateio": {
-          "funding_apr": -17.3229,
+        "binance": {
+          "funding_apr": 10.95,
           "interval_hours": 4.0,
-          "funding_rate": -7.91e-05,
+          "funding_rate": 5e-05,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 7.5424,
+          "interval_hours": 4.0,
+          "funding_rate": 3.444e-05,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": -39.9894,
+          "interval_hours": 4.0,
+          "funding_rate": -0.0001826,
+          "interval_basis": "reported"
+        },
+        "kraken": {
+          "funding_apr": -23.1124,
+          "interval_hours": 1.0,
+          "funding_rate": -2.638402479863484e-05,
+          "interval_basis": "protocol"
+        },
+        "hyperliquid": {
+          "funding_apr": 10.95,
+          "interval_hours": 1.0,
+          "funding_rate": 1.25e-05,
+          "interval_basis": "protocol"
+        },
+        "coinbase": {
+          "funding_apr": 1026.672,
+          "interval_hours": 1.0,
+          "funding_rate": 0.001172,
+          "interval_basis": "protocol"
+        }
+      }
+    },
+    {
+      "symbol": "PIEVERSE",
+      "price": 3.65,
+      "funding_rate_8h": 0.0001,
+      "funding_rate_raw": 5e-05,
+      "interval_hours": 4.0,
+      "funding_apr": 10.95,
+      "regime": "NEUTRAL",
+      "score_modifier": 1.0,
+      "modifier_reason": "neutral carry at 11% APR \u2014 inside the band that earns no adjustment",
+      "rsi7": 69.96,
+      "price_chg_24h": -15.50786,
+      "venue": "binance",
+      "venues_n": 3,
+      "apr_spread": 0.0,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 18224989.13,
+      "severity": 0.0,
+      "apr_trail": 8.6724,
+      "score_modifier_trail": 1.0,
+      "trail_n": 5,
+      "pos_share": 0.8,
+      "by_venue": {
+        "binance": {
+          "funding_apr": 10.95,
+          "interval_hours": 4.0,
+          "funding_rate": 5e-05,
+          "interval_basis": "reported"
+        },
+        "bybit": {
+          "funding_apr": 10.95,
+          "interval_hours": 4.0,
+          "funding_rate": 5e-05,
+          "interval_basis": "reported"
+        },
+        "gateio": {
+          "funding_apr": 10.95,
+          "interval_hours": 8.0,
+          "funding_rate": 0.0001,
           "interval_basis": "reported"
         }
       }
     },
     {
-      "symbol": "USDY",
-      "price": 1.16,
+      "symbol": "FLOKI",
+      "price": 1.636e-05,
+      "funding_rate_8h": -0.0002079,
+      "funding_rate_raw": -0.0002079,
+      "interval_hours": 8.0,
+      "funding_apr": -22.7651,
+      "regime": "SHORT_SQUEEZE_RISK",
+      "score_modifier": 1.0,
+      "modifier_reason": "shorts paying -23% APR, but no 7d RSI to separate a squeeze from a downtrend \u2014 the boost is withheld, not reduced",
+      "rsi7": null,
+      "price_chg_24h": 4.95249,
+      "venue": "gateio",
+      "venues_n": 1,
+      "apr_spread": null,
+      "interval_basis": "reported",
+      "gap_filled": false,
+      "oi_usd": 395265.74,
+      "severity": 0.3715,
+      "apr_trail": null,
+      "score_modifier_trail": 1.0,
+      "trail_n": null,
+      "pos_share": null,
+      "by_venue": {
+        "gateio": {
+          "funding_apr": -22.7651,
+          "interval_hours": 8.0,
+          "funding_rate": -0.0002079,
+          "interval_basis": "reported"
+        }
+      }
+    },
+    {
+      "symbol": "CRVUSD",
+      "price": 0.99729,
       "funding_rate_8h": null,
       "funding_rate_raw": null,
       "interval_hours": null,
@@ -2361,8 +2784,8 @@
       "regime": null,
       "score_modifier": 1.0,
       "modifier_reason": "no funding feed",
-      "rsi7": 68.15,
-      "price_chg_24h": -0.10648,
+      "rsi7": 43.47,
+      "price_chg_24h": 0.14889,
       "venue": null,
       "venues_n": null,
       "apr_spread": null,
@@ -2379,70 +2802,56 @@
   ],
   "carry_screen": [
     {
-      "symbol": "VVV",
-      "venue": "gateio",
-      "funding_apr": 24.1119,
+      "symbol": "CAP",
+      "venue": "binance",
+      "funding_apr": 102.8424,
       "interval_hours": 4.0,
-      "regime": "ELEVATED",
-      "oi_usd": 15580608.94,
+      "regime": "OVERHEATED_LONG",
+      "oi_usd": 8143699.4,
       "oi_known": true,
-      "apr_spread": 298.2561,
-      "net_apr": 20.9486,
+      "apr_spread": 91.8924,
+      "net_apr": 99.6791,
       "fee_drag_apr": 3.1633,
       "roundtrip_cost_pct": 0.26,
-      "breakeven_days": 3.94
+      "breakeven_days": 0.92
     },
     {
       "symbol": "FF",
-      "venue": "gateio",
-      "funding_apr": 10.95,
+      "venue": "binance",
+      "funding_apr": 69.3354,
       "interval_hours": 4.0,
-      "regime": "NEUTRAL",
-      "oi_usd": 8106122.43,
+      "regime": "OVERHEATED_LONG",
+      "oi_usd": 7337790.42,
       "oi_known": true,
-      "apr_spread": null,
-      "net_apr": 7.7867,
+      "apr_spread": 155.6871,
+      "net_apr": 66.1721,
       "fee_drag_apr": 3.1633,
       "roundtrip_cost_pct": 0.26,
-      "breakeven_days": 8.67
+      "breakeven_days": 1.37
     },
     {
-      "symbol": "HYPE",
-      "venue": "gateio",
-      "funding_apr": 10.95,
-      "interval_hours": 4.0,
-      "regime": "NEUTRAL",
-      "oi_usd": 141652997.46,
+      "symbol": "BNB",
+      "venue": "binance",
+      "funding_apr": 17.9427,
+      "interval_hours": 8.0,
+      "regime": "ELEVATED",
+      "oi_usd": 87583398.43,
       "oi_known": true,
-      "apr_spread": 87.8404,
-      "net_apr": 7.7867,
+      "apr_spread": 282.51,
+      "net_apr": 14.7794,
       "fee_drag_apr": 3.1633,
       "roundtrip_cost_pct": 0.26,
-      "breakeven_days": 8.67
+      "breakeven_days": 5.29
     },
     {
-      "symbol": "LIT",
-      "venue": "gateio",
+      "symbol": "XMR",
+      "venue": "binance",
       "funding_apr": 10.95,
-      "interval_hours": 4.0,
+      "interval_hours": 8.0,
       "regime": "NEUTRAL",
-      "oi_usd": 7268123.33,
+      "oi_usd": 18748987.74,
       "oi_known": true,
-      "apr_spread": 848.406,
-      "net_apr": 7.7867,
-      "fee_drag_apr": 3.1633,
-      "roundtrip_cost_pct": 0.26,
-      "breakeven_days": 8.67
-    },
-    {
-      "symbol": "PENGU",
-      "venue": "gateio",
-      "funding_apr": 10.95,
-      "interval_hours": 4.0,
-      "regime": "NEUTRAL",
-      "oi_usd": 6247715.45,
-      "oi_known": true,
-      "apr_spread": 1106.1994,
+      "apr_spread": 54.4855,
       "net_apr": 7.7867,
       "fee_drag_apr": 3.1633,
       "roundtrip_cost_pct": 0.26,
@@ -2450,13 +2859,251 @@
     },
     {
       "symbol": "PIEVERSE",
-      "venue": "gateio",
+      "venue": "binance",
+      "funding_apr": 10.95,
+      "interval_hours": 4.0,
+      "regime": "NEUTRAL",
+      "oi_usd": 18224989.13,
+      "oi_known": true,
+      "apr_spread": 0.0,
+      "net_apr": 7.7867,
+      "fee_drag_apr": 3.1633,
+      "roundtrip_cost_pct": 0.26,
+      "breakeven_days": 8.67
+    },
+    {
+      "symbol": "PYTH",
+      "venue": "binance",
+      "funding_apr": 10.95,
+      "interval_hours": 4.0,
+      "regime": "NEUTRAL",
+      "oi_usd": 5062233.96,
+      "oi_known": true,
+      "apr_spread": 1113.1136,
+      "net_apr": 7.7867,
+      "fee_drag_apr": 3.1633,
+      "roundtrip_cost_pct": 0.26,
+      "breakeven_days": 8.67
+    },
+    {
+      "symbol": "BCH",
+      "venue": "binance",
       "funding_apr": 10.95,
       "interval_hours": 8.0,
       "regime": "NEUTRAL",
-      "oi_usd": 10928869.06,
+      "oi_usd": 19144661.36,
       "oi_known": true,
-      "apr_spread": null,
+      "apr_spread": 623.2104,
+      "net_apr": 7.7867,
+      "fee_drag_apr": 3.1633,
+      "roundtrip_cost_pct": 0.26,
+      "breakeven_days": 8.67
+    },
+    {
+      "symbol": "XLM",
+      "venue": "binance",
+      "funding_apr": 10.95,
+      "interval_hours": 8.0,
+      "regime": "NEUTRAL",
+      "oi_usd": 18582856.97,
+      "oi_known": true,
+      "apr_spread": 186.2813,
+      "net_apr": 7.7867,
+      "fee_drag_apr": 3.1633,
+      "roundtrip_cost_pct": 0.26,
+      "breakeven_days": 8.67
+    },
+    {
+      "symbol": "SPX",
+      "venue": "binance",
+      "funding_apr": 10.95,
+      "interval_hours": 4.0,
+      "regime": "NEUTRAL",
+      "oi_usd": 5701752.06,
+      "oi_known": true,
+      "apr_spread": 21.8586,
+      "net_apr": 7.7867,
+      "fee_drag_apr": 3.1633,
+      "roundtrip_cost_pct": 0.26,
+      "breakeven_days": 8.67
+    },
+    {
+      "symbol": "VIRTUAL",
+      "venue": "binance",
+      "funding_apr": 10.95,
+      "interval_hours": 4.0,
+      "regime": "NEUTRAL",
+      "oi_usd": 5039480.52,
+      "oi_known": true,
+      "apr_spread": 86.7919,
+      "net_apr": 7.7867,
+      "fee_drag_apr": 3.1633,
+      "roundtrip_cost_pct": 0.26,
+      "breakeven_days": 8.67
+    },
+    {
+      "symbol": "LIT",
+      "venue": "binance",
+      "funding_apr": 10.95,
+      "interval_hours": 4.0,
+      "regime": "NEUTRAL",
+      "oi_usd": 18314990.13,
+      "oi_known": true,
+      "apr_spread": 864.7215,
+      "net_apr": 7.7867,
+      "fee_drag_apr": 3.1633,
+      "roundtrip_cost_pct": 0.26,
+      "breakeven_days": 8.67
+    },
+    {
+      "symbol": "TIA",
+      "venue": "binance",
+      "funding_apr": 10.95,
+      "interval_hours": 4.0,
+      "regime": "NEUTRAL",
+      "oi_usd": 5569845.34,
+      "oi_known": true,
+      "apr_spread": 1079.67,
+      "net_apr": 7.7867,
+      "fee_drag_apr": 3.1633,
+      "roundtrip_cost_pct": 0.26,
+      "breakeven_days": 8.67
+    },
+    {
+      "symbol": "XPL",
+      "venue": "binance",
+      "funding_apr": 10.95,
+      "interval_hours": 4.0,
+      "regime": "NEUTRAL",
+      "oi_usd": 13404489.41,
+      "oi_known": true,
+      "apr_spread": 554.5518,
+      "net_apr": 7.7867,
+      "fee_drag_apr": 3.1633,
+      "roundtrip_cost_pct": 0.26,
+      "breakeven_days": 8.67
+    },
+    {
+      "symbol": "LTC",
+      "venue": "binance",
+      "funding_apr": 10.95,
+      "interval_hours": 8.0,
+      "regime": "NEUTRAL",
+      "oi_usd": 43788092.15,
+      "oi_known": true,
+      "apr_spread": 83.22,
+      "net_apr": 7.7867,
+      "fee_drag_apr": 3.1633,
+      "roundtrip_cost_pct": 0.26,
+      "breakeven_days": 8.67
+    },
+    {
+      "symbol": "VVV",
+      "venue": "binance",
+      "funding_apr": 10.95,
+      "interval_hours": 4.0,
+      "regime": "NEUTRAL",
+      "oi_usd": 27217210.31,
+      "oi_known": true,
+      "apr_spread": 314.7687,
+      "net_apr": 7.7867,
+      "fee_drag_apr": 3.1633,
+      "roundtrip_cost_pct": 0.26,
+      "breakeven_days": 8.67
+    },
+    {
+      "symbol": "PENGU",
+      "venue": "binance",
+      "funding_apr": 10.95,
+      "interval_hours": 4.0,
+      "regime": "NEUTRAL",
+      "oi_usd": 8059235.79,
+      "oi_known": true,
+      "apr_spread": 1096.314,
+      "net_apr": 7.7867,
+      "fee_drag_apr": 3.1633,
+      "roundtrip_cost_pct": 0.26,
+      "breakeven_days": 8.67
+    },
+    {
+      "symbol": "POL",
+      "venue": "binance",
+      "funding_apr": 10.95,
+      "interval_hours": 4.0,
+      "regime": "NEUTRAL",
+      "oi_usd": 7751140.92,
+      "oi_known": true,
+      "apr_spread": 409.7171,
+      "net_apr": 7.7867,
+      "fee_drag_apr": 3.1633,
+      "roundtrip_cost_pct": 0.26,
+      "breakeven_days": 8.67
+    },
+    {
+      "symbol": "ETHFI",
+      "venue": "binance",
+      "funding_apr": 10.95,
+      "interval_hours": 4.0,
+      "regime": "NEUTRAL",
+      "oi_usd": 8777893.66,
+      "oi_known": true,
+      "apr_spread": 877.314,
+      "net_apr": 7.7867,
+      "fee_drag_apr": 3.1633,
+      "roundtrip_cost_pct": 0.26,
+      "breakeven_days": 8.67
+    },
+    {
+      "symbol": "FIL",
+      "venue": "binance",
+      "funding_apr": 10.95,
+      "interval_hours": 8.0,
+      "regime": "NEUTRAL",
+      "oi_usd": 7411735.03,
+      "oi_known": true,
+      "apr_spread": 655.7444,
+      "net_apr": 7.7867,
+      "fee_drag_apr": 3.1633,
+      "roundtrip_cost_pct": 0.26,
+      "breakeven_days": 8.67
+    },
+    {
+      "symbol": "DOGE",
+      "venue": "binance",
+      "funding_apr": 10.95,
+      "interval_hours": 8.0,
+      "regime": "NEUTRAL",
+      "oi_usd": 52933650.79,
+      "oi_known": true,
+      "apr_spread": 34.9784,
+      "net_apr": 7.7867,
+      "fee_drag_apr": 3.1633,
+      "roundtrip_cost_pct": 0.26,
+      "breakeven_days": 8.67
+    },
+    {
+      "symbol": "NEAR",
+      "venue": "binance",
+      "funding_apr": 10.95,
+      "interval_hours": 8.0,
+      "regime": "NEUTRAL",
+      "oi_usd": 73642426.78,
+      "oi_known": true,
+      "apr_spread": 51.684,
+      "net_apr": 7.7867,
+      "fee_drag_apr": 3.1633,
+      "roundtrip_cost_pct": 0.26,
+      "breakeven_days": 8.67
+    },
+    {
+      "symbol": "LDO",
+      "venue": "binance",
+      "funding_apr": 10.95,
+      "interval_hours": 8.0,
+      "regime": "NEUTRAL",
+      "oi_usd": 8331700.77,
+      "oi_known": true,
+      "apr_spread": 1140.8605,
       "net_apr": 7.7867,
       "fee_drag_apr": 3.1633,
       "roundtrip_cost_pct": 0.26,
@@ -2464,87 +3111,45 @@
     },
     {
       "symbol": "ASTER",
-      "venue": "gateio",
-      "funding_apr": 10.3806,
+      "venue": "binance",
+      "funding_apr": 10.95,
       "interval_hours": 4.0,
       "regime": "NEUTRAL",
-      "oi_usd": 10632388.24,
+      "oi_usd": 24622303.7,
       "oi_known": true,
-      "apr_spread": 837.9299,
-      "net_apr": 7.2173,
+      "apr_spread": 803.292,
+      "net_apr": 7.7867,
       "fee_drag_apr": 3.1633,
       "roundtrip_cost_pct": 0.26,
-      "breakeven_days": 9.14
+      "breakeven_days": 8.67
     },
     {
-      "symbol": "ONDO",
-      "venue": "gateio",
-      "funding_apr": 6.2853,
-      "interval_hours": 4.0,
-      "regime": "NEUTRAL",
-      "oi_usd": 5159723.09,
-      "oi_known": true,
-      "apr_spread": 673.5245,
-      "net_apr": 3.122,
-      "fee_drag_apr": 3.1633,
-      "roundtrip_cost_pct": 0.26,
-      "breakeven_days": 15.1
-    },
-    {
-      "symbol": "BNB",
-      "venue": "gateio",
-      "funding_apr": 6.1539,
+      "symbol": "SUI",
+      "venue": "binance",
+      "funding_apr": 10.95,
       "interval_hours": 8.0,
       "regime": "NEUTRAL",
-      "oi_usd": 101199154.22,
+      "oi_usd": 43104249.86,
       "oi_known": true,
-      "apr_spread": 293.0354,
-      "net_apr": 2.9906,
+      "apr_spread": 1015.6985,
+      "net_apr": 7.7867,
       "fee_drag_apr": 3.1633,
       "roundtrip_cost_pct": 0.26,
-      "breakeven_days": 15.42
+      "breakeven_days": 8.67
     },
     {
-      "symbol": "ZEC",
-      "venue": "gateio",
-      "funding_apr": 6.1101,
+      "symbol": "QNT",
+      "venue": "binance",
+      "funding_apr": 10.95,
       "interval_hours": 8.0,
       "regime": "NEUTRAL",
-      "oi_usd": 91088773.43,
+      "oi_usd": 7796708.23,
       "oi_known": true,
-      "apr_spread": 95.9681,
-      "net_apr": 2.9468,
+      "apr_spread": 6.3793,
+      "net_apr": 7.7867,
       "fee_drag_apr": 3.1633,
       "roundtrip_cost_pct": 0.26,
-      "breakeven_days": 15.53
-    },
-    {
-      "symbol": "LINK",
-      "venue": "gateio",
-      "funding_apr": 5.5407,
-      "interval_hours": 8.0,
-      "regime": "NEUTRAL",
-      "oi_usd": 19885412.17,
-      "oi_known": true,
-      "apr_spread": 101.6546,
-      "net_apr": 2.3774,
-      "fee_drag_apr": 3.1633,
-      "roundtrip_cost_pct": 0.26,
-      "breakeven_days": 17.13
-    },
-    {
-      "symbol": "XMR",
-      "venue": "gateio",
-      "funding_apr": 4.7195,
-      "interval_hours": 8.0,
-      "regime": "NEUTRAL",
-      "oi_usd": 16226943.06,
-      "oi_known": true,
-      "apr_spread": 157.4868,
-      "net_apr": 1.5562,
-      "fee_drag_apr": 3.1633,
-      "roundtrip_cost_pct": 0.26,
-      "breakeven_days": 20.11
+      "breakeven_days": 8.67
     }
   ]
 }
