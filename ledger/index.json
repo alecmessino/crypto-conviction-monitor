@@ -24,8 +24,8 @@
       "costs_in_headline": false
     },
     "from": "2026-08-05",
-    "to": "2026-12-23",
-    "legs": 108,
+    "to": "2026-12-24",
+    "legs": 109,
     "exclusions": {
       "legs_unusable": 4,
       "legs_before_boundary": 1,
@@ -794,28 +794,35 @@
         "book_ew": -10.385,
         "universe_ew": 57.4394,
         "benchmark": -26.479
+      },
+      {
+        "date": "2026-12-24",
+        "book": -4.9028,
+        "book_ew": -7.6116,
+        "universe_ew": 64.8845,
+        "benchmark": -23.7811
       }
     ],
     "totals": {
-      "book": -7.87,
-      "book_ew": -10.39,
-      "universe_ew": 57.44,
-      "benchmark": -26.48,
-      "exec_adjusted": -11.48
+      "book": -4.9,
+      "book_ew": -7.61,
+      "universe_ew": 64.88,
+      "benchmark": -23.78,
+      "exec_adjusted": -8.66
     },
     "decomposition": {
-      "weighting_pp": 2.52,
-      "selection_pp": -67.82,
-      "active_pp": -65.31,
-      "excess_vs_btc_pp": 18.61,
-      "excess_vs_ew_pp": -65.31,
+      "weighting_pp": 2.71,
+      "selection_pp": -72.5,
+      "active_pp": -69.79,
+      "excess_vs_btc_pp": 18.88,
+      "excess_vs_ew_pp": -69.79,
       "basis": "A = score-weighted Top-10; B = the same ten names, equal weight; C = the nightly persisted universe (50 names, median 43 priced on both nights), equal weight; D = BTC. A-B = weighting effect; B-C = selection effect versus the nightly 50-name opportunity set; A-C = total active effect versus that set. C is NOT the ~234-name live board. All four are chained over the same usable legs from the same price endpoints; B is exact, the same selection under the same missing-name rule."
     },
     "stats": {
-      "nights_positive": 49,
+      "nights_positive": 50,
       "nights_beat_btc": 50,
       "nights_beat_universe_ew": 41,
-      "nights_beat_book_ew": 57,
+      "nights_beat_book_ew": 58,
       "max_drawdown_pct": {
         "book": -47.9,
         "book_ew": -48.73,
@@ -823,35 +830,35 @@
         "benchmark": -50.92
       },
       "daily_vol_pct": {
-        "book": 3.795,
-        "book_ew": 3.717,
-        "universe_ew": 3.867,
-        "benchmark": 3.22
+        "book": 3.79,
+        "book_ew": 3.712,
+        "universe_ew": 3.87,
+        "benchmark": 3.226
       },
-      "beta_to_btc": 0.7717,
-      "alpha_daily_pct": 0.1727,
-      "residual_pp": 18.65,
-      "t_naive": 0.621,
-      "t_hac": 0.662,
+      "beta_to_btc": 0.7724,
+      "alpha_daily_pct": 0.1748,
+      "residual_pp": 19.05,
+      "t_naive": 0.635,
+      "t_hac": 0.683,
       "hac_lag": 4,
       "bootstrap": {
         "ci90_pp": [
-          -31.0,
-          66.56
+          -29.78,
+          66.68
         ],
         "ci95_pp": [
-          -39.61,
-          76.08
+          -39.1,
+          75.33
         ],
-        "p_below_zero": 0.2742,
+        "p_below_zero": 0.2747,
         "block": 3,
         "draws": 4000
       },
-      "turnover_oneway_mean_pct": 14.77,
-      "turnover_oneway_total_pct": 1595.1,
+      "turnover_oneway_mean_pct": 14.76,
+      "turnover_oneway_total_pct": 1609.1,
       "exec_bps_oneway": 25.0,
       "annualized": false,
-      "inference_note": "108 overnight legs cannot establish a residual effect, and cannot establish its absence either. The sign is stable across resampling schemes; the interval is not: a Newey-West t near 0.662 and a block-bootstrap 95% interval that includes zero under the short-block specification. Reported as WEAK / NOT ESTABLISHED."
+      "inference_note": "109 overnight legs cannot establish a residual effect, and cannot establish its absence either. The sign is stable across resampling schemes; the interval is not: a Newey-West t near 0.683 and a block-bootstrap 95% interval that includes zero under the short-block specification. Reported as WEAK / NOT ESTABLISHED."
     },
     "contribution": {
       "linking": "carino",
@@ -859,80 +866,80 @@
       "rows": [
         {
           "symbol": "BTW",
-          "pp": 6.39,
-          "share_of_gain": 0.1983,
+          "pp": 6.49,
+          "share_of_gain": 0.189,
           "legs_held": 5
         },
         {
           "symbol": "ARB",
-          "pp": 5.9,
-          "share_of_gain": 0.1833,
+          "pp": 6.0,
+          "share_of_gain": 0.1747,
           "legs_held": 11
         },
         {
           "symbol": "ENA",
-          "pp": 5.68,
-          "share_of_gain": 0.1763,
+          "pp": 5.77,
+          "share_of_gain": 0.168,
           "legs_held": 26
         },
         {
           "symbol": "ZEC",
-          "pp": 4.52,
-          "share_of_gain": 0.1403,
-          "legs_held": 107
-        },
-        {
-          "symbol": "HYPE",
-          "pp": 2.6,
-          "share_of_gain": 0.0809,
+          "pp": 5.38,
+          "share_of_gain": 0.1568,
           "legs_held": 108
         },
         {
+          "symbol": "HYPE",
+          "pp": 3.18,
+          "share_of_gain": 0.0926,
+          "legs_held": 109
+        },
+        {
           "symbol": "PUMP",
-          "pp": 2.29,
-          "share_of_gain": 0.071,
+          "pp": 2.32,
+          "share_of_gain": 0.0677,
           "legs_held": 3
         },
         {
           "symbol": "STRK",
-          "pp": 2.26,
-          "share_of_gain": 0.0701,
+          "pp": 2.29,
+          "share_of_gain": 0.0668,
           "legs_held": 6
         },
         {
           "symbol": "ETHFI",
-          "pp": 1.58,
-          "share_of_gain": 0.0492,
+          "pp": 1.61,
+          "share_of_gain": 0.0468,
           "legs_held": 1
         },
         {
+          "symbol": "SOL",
+          "pp": 0.55,
+          "share_of_gain": 0.0161,
+          "legs_held": 47
+        },
+        {
           "symbol": "LIT",
-          "pp": 0.29,
-          "share_of_gain": 0.0091,
+          "pp": 0.3,
+          "share_of_gain": 0.0087,
           "legs_held": 1
         },
         {
           "symbol": "S",
           "pp": 0.27,
-          "share_of_gain": 0.0082,
+          "share_of_gain": 0.0078,
           "legs_held": 1
-        },
-        {
-          "symbol": "SOL",
-          "pp": 0.26,
-          "share_of_gain": 0.0079,
-          "legs_held": 46
         },
         {
           "symbol": "UNI",
           "pp": 0.09,
-          "share_of_gain": 0.0028,
+          "share_of_gain": 0.0026,
           "legs_held": 65
         },
         {
           "symbol": "BTC",
           "pp": 0.08,
-          "share_of_gain": 0.0025,
+          "share_of_gain": 0.0024,
           "legs_held": 28
         },
         {
@@ -960,16 +967,16 @@
           "legs_held": 1
         },
         {
-          "symbol": "FIGR_HELOC",
-          "pp": -0.11,
-          "share_of_gain": 0.0,
-          "legs_held": 41
-        },
-        {
           "symbol": "PONS",
           "pp": -0.13,
           "share_of_gain": 0.0,
           "legs_held": 4
+        },
+        {
+          "symbol": "FIGR_HELOC",
+          "pp": -0.22,
+          "share_of_gain": 0.0,
+          "legs_held": 42
         },
         {
           "symbol": "LTC",
@@ -979,19 +986,25 @@
         },
         {
           "symbol": "XRP",
-          "pp": -0.31,
+          "pp": -0.32,
           "share_of_gain": 0.0,
           "legs_held": 10
         },
         {
+          "symbol": "XMR",
+          "pp": -0.34,
+          "share_of_gain": 0.0,
+          "legs_held": 88
+        },
+        {
           "symbol": "NEAR",
-          "pp": -0.38,
+          "pp": -0.39,
           "share_of_gain": 0.0,
           "legs_held": 65
         },
         {
           "symbol": "UB",
-          "pp": -0.41,
+          "pp": -0.42,
           "share_of_gain": 0.0,
           "legs_held": 2
         },
@@ -1003,165 +1016,159 @@
         },
         {
           "symbol": "PENGU",
-          "pp": -0.64,
+          "pp": -0.65,
           "share_of_gain": 0.0,
           "legs_held": 2
         },
         {
+          "symbol": "LINK",
+          "pp": -0.69,
+          "share_of_gain": 0.0,
+          "legs_held": 60
+        },
+        {
           "symbol": "BAT",
-          "pp": -0.68,
+          "pp": -0.69,
           "share_of_gain": 0.0,
           "legs_held": 1
         },
         {
           "symbol": "AAVE",
-          "pp": -0.82,
+          "pp": -0.83,
           "share_of_gain": 0.0,
           "legs_held": 3
         },
         {
-          "symbol": "XMR",
+          "symbol": "ETH",
           "pp": -0.87,
           "share_of_gain": 0.0,
-          "legs_held": 87
+          "legs_held": 29
         },
         {
           "symbol": "WLD",
-          "pp": -0.88,
+          "pp": -0.9,
           "share_of_gain": 0.0,
           "legs_held": 4
         },
         {
           "symbol": "AVAX",
-          "pp": -0.89,
+          "pp": -0.9,
           "share_of_gain": 0.0,
           "legs_held": 20
         },
         {
           "symbol": "BCH",
-          "pp": -0.95,
+          "pp": -0.96,
           "share_of_gain": 0.0,
           "legs_held": 4
         },
         {
-          "symbol": "LINK",
-          "pp": -1.01,
-          "share_of_gain": 0.0,
-          "legs_held": 59
-        },
-        {
           "symbol": "VVV",
-          "pp": -1.01,
+          "pp": -1.03,
           "share_of_gain": 0.0,
           "legs_held": 1
         },
         {
           "symbol": "ALGO",
-          "pp": -1.01,
+          "pp": -1.03,
           "share_of_gain": 0.0,
           "legs_held": 1
         },
         {
           "symbol": "ADA",
-          "pp": -1.05,
+          "pp": -1.07,
           "share_of_gain": 0.0,
           "legs_held": 9
         },
         {
           "symbol": "QNT",
-          "pp": -1.18,
+          "pp": -1.2,
           "share_of_gain": 0.0,
           "legs_held": 2
         },
         {
-          "symbol": "ETH",
-          "pp": -1.25,
-          "share_of_gain": 0.0,
-          "legs_held": 28
-        },
-        {
           "symbol": "RAY",
-          "pp": -1.29,
+          "pp": -1.31,
           "share_of_gain": 0.0,
           "legs_held": 2
         },
         {
           "symbol": "INJ",
-          "pp": -1.32,
+          "pp": -1.35,
           "share_of_gain": 0.0,
           "legs_held": 6
         },
         {
           "symbol": "TRX",
-          "pp": -1.38,
+          "pp": -1.35,
           "share_of_gain": 0.0,
-          "legs_held": 37
+          "legs_held": 38
         },
         {
           "symbol": "TIA",
-          "pp": -1.44,
+          "pp": -1.46,
           "share_of_gain": 0.0,
           "legs_held": 4
         },
         {
           "symbol": "RAIN",
-          "pp": -1.55,
+          "pp": -1.58,
           "share_of_gain": 0.0,
           "legs_held": 35
         },
         {
           "symbol": "HBAR",
-          "pp": -1.58,
+          "pp": -1.61,
           "share_of_gain": 0.0,
           "legs_held": 7
         },
         {
           "symbol": "LEO",
-          "pp": -1.66,
+          "pp": -1.74,
           "share_of_gain": 0.0,
-          "legs_held": 38
+          "legs_held": 39
         },
         {
           "symbol": "Q",
-          "pp": -1.71,
+          "pp": -1.74,
           "share_of_gain": 0.0,
           "legs_held": 3
         },
         {
           "symbol": "SUI",
-          "pp": -1.75,
+          "pp": -1.78,
           "share_of_gain": 0.0,
           "legs_held": 17
         },
         {
           "symbol": "WBT",
-          "pp": -2.07,
+          "pp": -1.8,
           "share_of_gain": 0.0,
-          "legs_held": 89
+          "legs_held": 90
         },
         {
           "symbol": "XLM",
-          "pp": -2.67,
+          "pp": -2.71,
           "share_of_gain": 0.0,
           "legs_held": 7
         },
         {
           "symbol": "PEPE",
-          "pp": -3.42,
+          "pp": -3.48,
           "share_of_gain": 0.0,
           "legs_held": 13
         },
         {
           "symbol": "BNB",
-          "pp": -3.71,
+          "pp": -3.77,
           "share_of_gain": 0.0,
           "legs_held": 51
         }
       ],
-      "reconciles_to_pp": -7.87,
+      "reconciles_to_pp": -4.9,
       "residual_pp": -0.0,
-      "top1_share_of_gain": 0.1983,
-      "top5_share_of_gain": 0.7791,
+      "top1_share_of_gain": 0.189,
+      "top5_share_of_gain": 0.781,
       "names_ever_held": 50
     },
     "nights": {
@@ -1188,126 +1195,126 @@
         }
       ],
       "top3_pp": 35.68,
-      "top3_share_of_arithmetic_sum": null,
-      "arithmetic_sum_pp": -0.61,
+      "top3_share_of_arithmetic_sum": 13.6733,
+      "arithmetic_sum_pp": 2.61,
       "basis": "shares of the arithmetic sum of nightly returns, not of the chained total"
     },
     "holdings": [
       {
-        "symbol": "XMR",
-        "target_weight": 0.1172,
-        "live_weight": 0.1151,
-        "drift": -0.0021,
-        "return": -0.0423,
+        "symbol": "ZEC",
+        "target_weight": 0.1354,
+        "live_weight": 0.1391,
+        "drift": 0.0038,
+        "return": 0.0609,
         "status": "priced",
-        "contribution_pp": -0.87,
-        "legs_held": 87
-      },
-      {
-        "symbol": "HYPE",
-        "target_weight": 0.1071,
-        "live_weight": 0.109,
-        "drift": 0.0019,
-        "return": -0.0077,
-        "status": "priced",
-        "contribution_pp": 2.6,
+        "contribution_pp": 5.38,
         "legs_held": 108
       },
       {
-        "symbol": "FIGR_HELOC",
-        "target_weight": 0.1042,
-        "live_weight": 0.1082,
-        "drift": 0.004,
-        "return": 0.0127,
+        "symbol": "HYPE",
+        "target_weight": 0.1063,
+        "live_weight": 0.1083,
+        "drift": 0.0021,
+        "return": 0.0522,
         "status": "priced",
-        "contribution_pp": -0.11,
-        "legs_held": 41
-      },
-      {
-        "symbol": "TRX",
-        "target_weight": 0.1027,
-        "live_weight": 0.1055,
-        "drift": 0.0027,
-        "return": 0.0009,
-        "status": "priced",
-        "contribution_pp": -1.38,
-        "legs_held": 37
+        "contribution_pp": 3.18,
+        "legs_held": 109
       },
       {
         "symbol": "ETH",
-        "target_weight": 0.1013,
-        "live_weight": 0.1002,
-        "drift": -0.0011,
-        "return": -0.0353,
+        "target_weight": 0.1048,
+        "live_weight": 0.1055,
+        "drift": 0.0007,
+        "return": 0.039,
         "status": "priced",
-        "contribution_pp": -1.25,
-        "legs_held": 28
+        "contribution_pp": -0.87,
+        "legs_held": 29
+      },
+      {
+        "symbol": "FIGR_HELOC",
+        "target_weight": 0.1019,
+        "live_weight": 0.0977,
+        "drift": -0.0042,
+        "return": -0.0106,
+        "status": "priced",
+        "contribution_pp": -0.22,
+        "legs_held": 42
       },
       {
         "symbol": "LINK",
-        "target_weight": 0.0999,
-        "live_weight": 0.0977,
-        "drift": -0.0022,
-        "return": -0.0464,
+        "target_weight": 0.1004,
+        "live_weight": 0.1006,
+        "drift": 0.0002,
+        "return": 0.0342,
         "status": "priced",
-        "contribution_pp": -1.01,
-        "legs_held": 59
+        "contribution_pp": -0.69,
+        "legs_held": 60
       },
       {
-        "symbol": "LEO",
-        "target_weight": 0.097,
-        "live_weight": 0.0994,
-        "drift": 0.0025,
-        "return": 0.0,
+        "symbol": "TRX",
+        "target_weight": 0.0946,
+        "live_weight": 0.0922,
+        "drift": -0.0024,
+        "return": 0.0062,
         "status": "priced",
-        "contribution_pp": -1.66,
+        "contribution_pp": -1.35,
         "legs_held": 38
       },
       {
         "symbol": "SOL",
-        "target_weight": 0.0926,
-        "live_weight": 0.092,
-        "drift": -0.0006,
-        "return": -0.0311,
+        "target_weight": 0.0917,
+        "live_weight": 0.0918,
+        "drift": 0.0001,
+        "return": 0.0332,
         "status": "priced",
-        "contribution_pp": 0.26,
-        "legs_held": 46
+        "contribution_pp": 0.55,
+        "legs_held": 47
       },
       {
-        "symbol": "PEPE",
-        "target_weight": 0.0912,
-        "live_weight": 0.0861,
-        "drift": -0.005,
-        "return": -0.0789,
+        "symbol": "LEO",
+        "target_weight": 0.0888,
+        "live_weight": 0.0855,
+        "drift": -0.0033,
+        "return": -0.0056,
         "status": "priced",
-        "contribution_pp": -3.42,
-        "legs_held": 13
+        "contribution_pp": -1.74,
+        "legs_held": 39
+      },
+      {
+        "symbol": "XMR",
+        "target_weight": 0.0888,
+        "live_weight": 0.0915,
+        "drift": 0.0028,
+        "return": 0.0642,
+        "status": "priced",
+        "contribution_pp": -0.34,
+        "legs_held": 88
       },
       {
         "symbol": "WBT",
-        "target_weight": 0.0868,
-        "live_weight": 0.0867,
-        "drift": -0.0001,
-        "return": -0.0265,
+        "target_weight": 0.0873,
+        "live_weight": 0.0876,
+        "drift": 0.0003,
+        "return": 0.0358,
         "status": "priced",
-        "contribution_pp": -2.07,
-        "legs_held": 89
+        "contribution_pp": -1.8,
+        "legs_held": 90
       }
     ],
     "concentration": {
       "names": 10,
-      "effective_positions": 9.93,
-      "max_weight": 0.1172,
-      "max_symbol": "XMR"
+      "effective_positions": 9.82,
+      "max_weight": 0.1354,
+      "max_symbol": "ZEC"
     },
     "edge": {
-      "mean_ic": -0.0602,
+      "mean_ic": -0.0604,
       "ci": [
-        -0.0959,
-        -0.0244
+        -0.0958,
+        -0.025
       ],
-      "t_stat": -3.301,
-      "legs": 103,
+      "t_stat": -3.347,
+      "legs": 104,
       "min_legs": 40,
       "measurable": true,
       "verdict": "Conviction orders the universe backwards \u2014 the ranking is inverted.",
