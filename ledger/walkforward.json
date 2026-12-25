@@ -1,15 +1,15 @@
 {
  "version": 1,
- "generated_at": "2026-12-24T13:58:30.822404+00:00",
+ "generated_at": "2026-12-25T13:54:27.919121+00:00",
  "spec_hash": "91bbc2a7e466",
  "sample": "forward",
  "sample_label": "FORWARD CROSS-SECTIONAL SAMPLE",
  "universe": "ledger/xsec/ \u2014 the whole scored cross-section",
  "population": "complete (every de-duplicated non-stable asset scored that night)",
  "sample_caveat": "Began accumulating 2026-09-15. Wide and shallow: it measures the population the board actually publishes, and it has not yet measured anything.",
- "nights": 70,
+ "nights": 71,
  "from": "2026-09-15",
- "to": "2026-12-24",
+ "to": "2026-12-25",
  "horizons": [
   1,
   7,
@@ -27,41 +27,41 @@
  "not_comparable_because": "The published IC matrix is measured on the LEGACY sample \u2014 ledger/signals.csv, the top fifty by conviction, 48 nights. This report is measured on the FORWARD sample \u2014 ledger/xsec/, the whole scored cross-section, which began on 2026-09-15. Different populations over different windows: the numbers are not alternative estimates of one quantity and must never be averaged, compared or presented as though one confirms or contradicts the other. Three nights admit at most two one-day legs, so this report cannot reproduce a 43-leg figure at any horizon.",
  "coverage": {
   "1": {
-   "realised": 14582,
+   "realised": 14814,
    "horizon-incomplete": 234,
-   "left-universe": 195,
+   "left-universe": 197,
    "unpriced": 1404,
-   "total": 16415
+   "total": 16649
   },
   "7": {
    "realised": 12660,
-   "horizon-incomplete": 702,
+   "horizon-incomplete": 936,
    "left-universe": 486,
    "unpriced": 2567,
-   "total": 16415
+   "total": 16649
   },
   "30": {
    "realised": 7888,
-   "horizon-incomplete": 1638,
+   "horizon-incomplete": 1872,
    "left-universe": 804,
    "unpriced": 6085,
-   "total": 16415
+   "total": 16649
   }
  },
  "ic": {
   "composite": {
    "1": {
-    "legs": 63,
-    "legs_seen": 63,
+    "legs": 64,
+    "legs_seen": 64,
     "min_legs": 40,
     "names_mean": 231.5,
-    "ic": -0.0265,
+    "ic": -0.0272,
     "ci": [
      -0.0662,
-     0.0131
+     0.0118
     ],
-    "se": 0.0202,
-    "t_stat": -1.312,
+    "se": 0.0199,
+    "t_stat": -1.366,
     "legs_positive": 25,
     "sufficient": true,
     "state": "SPANS_ZERO",
@@ -107,18 +107,18 @@
   },
   "DEPTH": {
    "1": {
-    "legs": 63,
-    "legs_seen": 63,
+    "legs": 64,
+    "legs_seen": 64,
     "min_legs": 40,
     "names_mean": 231.5,
-    "ic": -0.0183,
+    "ic": -0.0171,
     "ci": [
-     -0.0406,
-     0.004
+     -0.0392,
+     0.005
     ],
-    "se": 0.0114,
-    "t_stat": -1.61,
-    "legs_positive": 26,
+    "se": 0.0113,
+    "t_stat": -1.518,
+    "legs_positive": 27,
     "sufficient": true,
     "state": "SPANS_ZERO",
     "detail": "the interval includes zero \u2014 neither evidence for nor against",
@@ -163,17 +163,17 @@
   },
   "CONFIRM": {
    "1": {
-    "legs": 63,
-    "legs_seen": 63,
+    "legs": 64,
+    "legs_seen": 64,
     "min_legs": 40,
     "names_mean": 231.5,
-    "ic": 0.0049,
+    "ic": 0.0011,
     "ci": [
-     -0.0401,
-     0.05
+     -0.0438,
+     0.0461
     ],
-    "se": 0.023,
-    "t_stat": 0.214,
+    "se": 0.0229,
+    "t_stat": 0.05,
     "legs_positive": 32,
     "sufficient": true,
     "state": "SPANS_ZERO",
@@ -219,18 +219,18 @@
   },
   "LIQUIDITY": {
    "1": {
-    "legs": 63,
-    "legs_seen": 63,
+    "legs": 64,
+    "legs_seen": 64,
     "min_legs": 40,
     "names_mean": 231.5,
-    "ic": -0.0643,
+    "ic": -0.0622,
     "ci": [
-     -0.119,
-     -0.0096
+     -0.1162,
+     -0.0082
     ],
-    "se": 0.0279,
-    "t_stat": -2.306,
-    "legs_positive": 23,
+    "se": 0.0275,
+    "t_stat": -2.258,
+    "legs_positive": 24,
     "sufficient": true,
     "state": "NEGATIVE",
     "detail": "the interval lies entirely below zero",
@@ -275,17 +275,17 @@
   },
   "SUPPLY": {
    "1": {
-    "legs": 63,
-    "legs_seen": 63,
+    "legs": 64,
+    "legs_seen": 64,
     "min_legs": 40,
     "names_mean": 231.5,
-    "ic": 0.0479,
+    "ic": 0.0468,
     "ci": [
-     0.0124,
-     0.0834
+     0.0118,
+     0.0818
     ],
-    "se": 0.0181,
-    "t_stat": 2.647,
+    "se": 0.0178,
+    "t_stat": 2.623,
     "legs_positive": 42,
     "sufficient": true,
     "state": "POSITIVE",
@@ -331,17 +331,17 @@
   },
   "FUNDING": {
    "1": {
-    "legs": 62,
-    "legs_seen": 63,
+    "legs": 63,
+    "legs_seen": 64,
     "min_legs": 40,
     "names_mean": 231.5,
-    "ic": 0.0089,
+    "ic": 0.0081,
     "ci": [
-     -0.0124,
-     0.0302
+     -0.013,
+     0.0291
     ],
-    "se": 0.0109,
-    "t_stat": 0.818,
+    "se": 0.0107,
+    "t_stat": 0.751,
     "legs_positive": 30,
     "sufficient": true,
     "state": "SPANS_ZERO",
@@ -389,16 +389,16 @@
  "hit_rate_by_tier": {
   "T1": {
    "1": {
-    "n": 221,
+    "n": 222,
     "unit": "symbol-days",
-    "hit_rate": 0.4208,
+    "hit_rate": 0.4234,
     "hit_ci": [
-     0.3576,
-     0.4867
+     0.3603,
+     0.4892
     ],
-    "mean_ret_pct": -0.6113,
+    "mean_ret_pct": -0.5788,
     "state": "MEASURED",
-    "detail": "93 of 221 positive symbol-days"
+    "detail": "94 of 222 positive symbol-days"
    },
    "7": {
     "n": 203,
@@ -427,16 +427,16 @@
   },
   "T2": {
    "1": {
-    "n": 152,
+    "n": 154,
     "unit": "symbol-days",
-    "hit_rate": 0.4803,
+    "hit_rate": 0.487,
     "hit_ci": [
-     0.4023,
-     0.5592
+     0.4094,
+     0.5653
     ],
-    "mean_ret_pct": 0.5012,
+    "mean_ret_pct": 0.5065,
     "state": "MEASURED",
-    "detail": "73 of 152 positive symbol-days"
+    "detail": "75 of 154 positive symbol-days"
    },
    "7": {
     "n": 126,
@@ -465,16 +465,16 @@
   },
   "T3": {
    "1": {
-    "n": 518,
+    "n": 529,
     "unit": "symbol-days",
-    "hit_rate": 0.4093,
+    "hit_rate": 0.4197,
     "hit_ci": [
-     0.3677,
-     0.4521
+     0.3783,
+     0.4621
     ],
-    "mean_ret_pct": -0.5842,
+    "mean_ret_pct": -0.545,
     "state": "MEASURED",
-    "detail": "212 of 518 positive symbol-days"
+    "detail": "222 of 529 positive symbol-days"
    },
    "7": {
     "n": 478,
@@ -503,16 +503,16 @@
   },
   "T4": {
    "1": {
-    "n": 902,
+    "n": 910,
     "unit": "symbol-days",
-    "hit_rate": 0.4002,
+    "hit_rate": 0.4022,
     "hit_ci": [
-     0.3687,
-     0.4326
+     0.3708,
+     0.4344
     ],
-    "mean_ret_pct": -0.5323,
+    "mean_ret_pct": -0.5243,
     "state": "MEASURED",
-    "detail": "361 of 902 positive symbol-days"
+    "detail": "366 of 910 positive symbol-days"
    },
    "7": {
     "n": 831,
@@ -541,16 +541,16 @@
   },
   "T5": {
    "1": {
-    "n": 12789,
+    "n": 12999,
     "unit": "symbol-days",
-    "hit_rate": 0.3903,
+    "hit_rate": 0.3932,
     "hit_ci": [
-     0.3818,
-     0.3987
+     0.3848,
+     0.4016
     ],
-    "mean_ret_pct": -0.3122,
+    "mean_ret_pct": -0.297,
     "state": "MEASURED",
-    "detail": "4991 of 12789 positive symbol-days"
+    "detail": "5111 of 12999 positive symbol-days"
    },
    "7": {
     "n": 11022,
@@ -613,16 +613,16 @@
   },
   "RISK-ON": {
    "1": {
-    "n": 13197,
+    "n": 13429,
     "unit": "symbol-days",
-    "hit_rate": 0.3968,
+    "hit_rate": 0.4002,
     "hit_ci": [
-     0.3884,
-     0.4051
+     0.3919,
+     0.4085
     ],
-    "mean_ret_pct": -0.2977,
+    "mean_ret_pct": -0.2808,
     "state": "MEASURED",
-    "detail": "5236 of 13197 positive symbol-days"
+    "detail": "5374 of 13429 positive symbol-days"
    },
    "7": {
     "n": 12434,
@@ -659,28 +659,28 @@
    "by_horizon": {
     "1": {
      "flagged": {
-      "n": 1442,
+      "n": 1460,
       "unit": "symbol-days",
-      "hit_rate": 0.3759,
+      "hit_rate": 0.3829,
       "hit_ci": [
-       0.3512,
-       0.4012
+       0.3583,
+       0.4081
       ],
-      "mean_ret_pct": -0.6374,
+      "mean_ret_pct": -0.6144,
       "state": "MEASURED",
-      "detail": "542 of 1442 positive symbol-days"
+      "detail": "559 of 1460 positive symbol-days"
      },
      "unflagged": {
-      "n": 13140,
+      "n": 13354,
       "unit": "symbol-days",
-      "hit_rate": 0.3948,
+      "hit_rate": 0.3976,
       "hit_ci": [
-       0.3865,
-       0.4032
+       0.3893,
+       0.4059
       ],
-      "mean_ret_pct": -0.298,
+      "mean_ret_pct": -0.283,
       "state": "MEASURED",
-      "detail": "5188 of 13140 positive symbol-days"
+      "detail": "5309 of 13354 positive symbol-days"
      }
     },
     "7": {
@@ -745,28 +745,28 @@
    "by_horizon": {
     "1": {
      "flagged": {
-      "n": 5157,
+      "n": 5254,
       "unit": "symbol-days",
-      "hit_rate": 0.4107,
+      "hit_rate": 0.4155,
       "hit_ci": [
-       0.3973,
-       0.4242
+       0.4022,
+       0.4289
       ],
-      "mean_ret_pct": -0.2754,
+      "mean_ret_pct": -0.2536,
       "state": "MEASURED",
-      "detail": "2118 of 5157 positive symbol-days"
+      "detail": "2183 of 5254 positive symbol-days"
      },
      "unflagged": {
-      "n": 9425,
+      "n": 9560,
       "unit": "symbol-days",
-      "hit_rate": 0.3832,
+      "hit_rate": 0.3855,
       "hit_ci": [
-       0.3735,
-       0.3931
+       0.3758,
+       0.3953
       ],
-      "mean_ret_pct": -0.3623,
+      "mean_ret_pct": -0.3499,
       "state": "MEASURED",
-      "detail": "3612 of 9425 positive symbol-days"
+      "detail": "3685 of 9560 positive symbol-days"
      }
     },
     "7": {
@@ -831,28 +831,28 @@
    "by_horizon": {
     "1": {
      "flagged": {
-      "n": 1370,
+      "n": 1386,
       "unit": "symbol-days",
-      "hit_rate": 0.3832,
+      "hit_rate": 0.3903,
       "hit_ci": [
-       0.3578,
-       0.4092
+       0.365,
+       0.4163
       ],
-      "mean_ret_pct": -0.6732,
+      "mean_ret_pct": -0.6466,
       "state": "MEASURED",
-      "detail": "525 of 1370 positive symbol-days"
+      "detail": "541 of 1386 positive symbol-days"
      },
      "unflagged": {
-      "n": 13212,
+      "n": 13428,
       "unit": "symbol-days",
-      "hit_rate": 0.394,
+      "hit_rate": 0.3967,
       "hit_ci": [
-       0.3857,
-       0.4023
+       0.3885,
+       0.405
       ],
-      "mean_ret_pct": -0.2961,
+      "mean_ret_pct": -0.2815,
       "state": "MEASURED",
-      "detail": "5205 of 13212 positive symbol-days"
+      "detail": "5327 of 13428 positive symbol-days"
      }
     },
     "7": {
@@ -917,28 +917,28 @@
    "by_horizon": {
     "1": {
      "flagged": {
-      "n": 932,
+      "n": 954,
       "unit": "symbol-days",
-      "hit_rate": 0.118,
+      "hit_rate": 0.1205,
       "hit_ci": [
-       0.0989,
-       0.1403
+       0.1014,
+       0.1427
       ],
-      "mean_ret_pct": -0.0022,
+      "mean_ret_pct": -0.0019,
       "state": "MEASURED",
-      "detail": "110 of 932 positive symbol-days"
+      "detail": "115 of 954 positive symbol-days"
      },
      "unflagged": {
-      "n": 13650,
+      "n": 13860,
       "unit": "symbol-days",
-      "hit_rate": 0.4117,
+      "hit_rate": 0.4151,
       "hit_ci": [
-       0.4035,
-       0.42
+       0.4069,
+       0.4233
       ],
-      "mean_ret_pct": -0.354,
+      "mean_ret_pct": -0.3373,
       "state": "MEASURED",
-      "detail": "5620 of 13650 positive symbol-days"
+      "detail": "5753 of 13860 positive symbol-days"
      }
     },
     "7": {
@@ -1003,28 +1003,28 @@
    "by_horizon": {
     "1": {
      "flagged": {
-      "n": 671,
+      "n": 680,
       "unit": "symbol-days",
-      "hit_rate": 0.3994,
+      "hit_rate": 0.4074,
       "hit_ci": [
-       0.363,
-       0.4369
+       0.371,
+       0.4447
       ],
-      "mean_ret_pct": -0.6262,
+      "mean_ret_pct": -0.5903,
       "state": "MEASURED",
-      "detail": "268 of 671 positive symbol-days"
+      "detail": "277 of 680 positive symbol-days"
      },
      "unflagged": {
-      "n": 13911,
+      "n": 14134,
       "unit": "symbol-days",
-      "hit_rate": 0.3926,
+      "hit_rate": 0.3956,
       "hit_ci": [
-       0.3846,
-       0.4008
+       0.3875,
+       0.4037
       ],
-      "mean_ret_pct": -0.3173,
+      "mean_ret_pct": -0.3025,
       "state": "MEASURED",
-      "detail": "5462 of 13911 positive symbol-days"
+      "detail": "5591 of 14134 positive symbol-days"
      }
     },
     "7": {
@@ -1103,5 +1103,5 @@
   }
  },
  "basis": "Walk-forward over the recorded cross-section. Every snapshot is joined to prices recorded at exactly snapshot + horizon days and to nothing else; a horizon that has not elapsed, a symbol that left the universe and a night that was never recorded are three different states and are reported as three. Nothing here is calibrated from: the factor bounds and the dominance thresholds are fixed by AUDIT-PHASE2A and are not re-fitted on this sample.",
- "sufficiency": "This report runs on whatever history exists and says so. With 70 night(s) recorded, 6 of 18 IC cells are measurable; the rest read INSUFFICIENT, which is a statement about the sample and not about the signal."
+ "sufficiency": "This report runs on whatever history exists and says so. With 71 night(s) recorded, 6 of 18 IC cells are measurable; the rest read INSUFFICIENT, which is a statement about the sample and not about the signal."
 }
